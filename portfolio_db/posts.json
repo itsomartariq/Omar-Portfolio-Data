@@ -9,6 +9,22 @@
     "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/"
   },
   {
+    "id": "li-7539949934746370048",
+    "type": "post",
+    "header": "Dec 19, 2026",
+    "title": "Moving My Portfolio Data & CV to a Public GitHub Repo",
+    "text": "Salamün Aleyküm.\n\nI mentioned in my last post that I wanted to upgrade my interactive portfolio website using the same GitHub storage trick, and today we -alhamdullilah- actually did it.\n\nBefore, every time I added a new LinkedIn post, project, certificate, or updated my CV, all those JSON files and compressed images were sitting inside the website folder itself, so I had to redeploy the whole website on Firebase Hosting every single time. Now the website itself stays light on Firebase Hosting, and all the dynamic stuff -posts, projects, experiences, awards, skills, recommendations, and my CV- is fetched live from a separate public GitHub repo, https://github.com/itsomartariq/Omar-Portfolio-Data\n\nWe also put a simple one-click upload script right inside my project folder outside the live website folder, so whenever something changes I can just run it and push straight to GitHub in one go without touching Firebase Hosting at all.\n\nYou can check out the live portfolio anytime at https://imomartariq.web.app/\n\nMore upgrades coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_portfolio_github.webp",
+        "alt": "Omar-Portfolio-Data GitHub Repository"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539949934746370048/"
+  },
+  {
     "id": "li-7539772573232816129",
     "type": "post",
     "header": "Dec 18, 2026",
@@ -54,7 +70,7 @@
         "alt": "Ankara University TÖMER Listening Test Website"
       }
     ],
-    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/recent-activity/all/"
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539773706672418818/"
   },
   {
     "id": "li-7538204801541595136",

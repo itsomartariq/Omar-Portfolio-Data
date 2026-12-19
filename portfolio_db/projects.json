@@ -20,7 +20,7 @@
     "period": "Dec 2026 – Present",
     "category": "AI & Automation",
     "image": "assets/projects/proj_01-omar-tariq-interactive-portfolio.webp",
-    "description": "Built my interactive portfolio website featuring a retro TV pixel game, school buildings gallery, museum project wall, animated experience book, pyramid trophy conveyor, second-brain skill graph, and Egyptian passport recommendation visas powered by pluggable JSON files.",
+    "description": "Built my interactive portfolio website featuring a retro TV pixel game, school buildings gallery, museum project wall, animated experience book, pyramid trophy conveyor, second-brain skill graph, and Egyptian passport recommendation visas, fetching all live JSONs, CV, and media from my public GitHub repo (itsomartariq/Omar-Portfolio-Data).",
     "tags": [
       "JavaScript",
       "HTML5",
