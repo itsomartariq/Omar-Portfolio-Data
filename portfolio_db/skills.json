@@ -1,0 +1,331 @@
+{
+  "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/skills/",
+  "skills": [
+    {
+      "name": "Python (Programming Language)",
+      "group": "AI & Agents",
+      "hue": 190,
+      "weight": 3.0
+    },
+    {
+      "name": "Artificial Intelligence (AI)",
+      "group": "AI & Agents",
+      "hue": 192,
+      "weight": 3.0
+    },
+    {
+      "name": "C++",
+      "group": "Hardware & Robotics",
+      "hue": 215,
+      "weight": 2.9
+    },
+    {
+      "name": "JavaScript",
+      "group": "Software & Web",
+      "hue": 140,
+      "weight": 2.9
+    },
+    {
+      "name": "Full-Stack Web Development",
+      "group": "Software & Web",
+      "hue": 148,
+      "weight": 2.9
+    },
+    {
+      "name": "Pixel Art",
+      "group": "Creative & 3D",
+      "hue": 285,
+      "weight": 2.7
+    },
+    {
+      "name": "Educational Technology",
+      "group": "Leadership & Craft",
+      "hue": 40,
+      "weight": 2.6
+    },
+    {
+      "name": "JSON",
+      "group": "Software & Web",
+      "hue": 162,
+      "weight": 2.3
+    },
+    {
+      "name": "GitHub",
+      "group": "Software & Web",
+      "hue": 124,
+      "weight": 2.5
+    },
+    {
+      "name": "Web Development",
+      "group": "Software & Web",
+      "hue": 152,
+      "weight": 2.7
+    },
+    {
+      "name": "Ffmpeg",
+      "group": "Software & Web",
+      "hue": 174,
+      "weight": 2.4
+    },
+    {
+      "name": "Playwright",
+      "group": "Software & Web",
+      "hue": 170,
+      "weight": 2.4
+    },
+    {
+      "name": "AI Agents",
+      "group": "AI & Agents",
+      "hue": 186,
+      "weight": 2.9
+    },
+    {
+      "name": "Workflow Automation",
+      "group": "AI & Agents",
+      "hue": 176,
+      "weight": 2.6
+    },
+    {
+      "name": "Prompt Engineering",
+      "group": "AI & Agents",
+      "hue": 182,
+      "weight": 2.5
+    },
+    {
+      "name": "Leadership",
+      "group": "Leadership & Craft",
+      "hue": 44,
+      "weight": 2.6
+    },
+    {
+      "name": "Public Speaking",
+      "group": "Leadership & Craft",
+      "hue": 38,
+      "weight": 2.5
+    },
+    {
+      "name": "Mentoring",
+      "group": "Leadership & Craft",
+      "hue": 34,
+      "weight": 2.6
+    },
+    {
+      "name": "Animation",
+      "group": "Creative & 3D",
+      "hue": 292,
+      "weight": 2.5
+    },
+    {
+      "name": "Digital Illustration",
+      "group": "Creative & 3D",
+      "hue": 298,
+      "weight": 2.5
+    },
+    {
+      "name": "Adobe Photoshop",
+      "group": "Creative & 3D",
+      "hue": 304,
+      "weight": 2.4
+    },
+    {
+      "name": "3D Modeling",
+      "group": "Creative & 3D",
+      "hue": 310,
+      "weight": 2.4
+    },
+    {
+      "name": "Prototyping",
+      "group": "Hardware & Robotics",
+      "hue": 244,
+      "weight": 2.4
+    },
+    {
+      "name": "Internet of Things (IoT)",
+      "group": "Hardware & Robotics",
+      "hue": 208,
+      "weight": 2.4
+    },
+    {
+      "name": "Competitive Programming",
+      "group": "Hardware & Robotics",
+      "hue": 220,
+      "weight": 2.5
+    },
+    {
+      "name": "REST APIs",
+      "group": "Software & Web",
+      "hue": 166,
+      "weight": 2.4
+    },
+    {
+      "name": "Java",
+      "group": "Software & Web",
+      "hue": 225,
+      "weight": 2.2
+    },
+    {
+      "name": "Game Development",
+      "group": "Software & Web",
+      "hue": 240,
+      "weight": 2.4
+    },
+    {
+      "name": "Front-End Development",
+      "group": "Software & Web",
+      "hue": 158,
+      "weight": 2.5
+    },
+    {
+      "name": "Large Language Models (LLM)",
+      "group": "AI & Agents",
+      "hue": 198,
+      "weight": 2.6
+    },
+    {
+      "name": "Machine Learning",
+      "group": "AI & Agents",
+      "hue": 204,
+      "weight": 2.4
+    },
+    {
+      "name": "DaVinci Resolve",
+      "group": "Creative & 3D",
+      "hue": 278,
+      "weight": 2.4
+    },
+    {
+      "name": "Adobe After Effects",
+      "group": "Creative & 3D",
+      "hue": 272,
+      "weight": 2.3
+    },
+    {
+      "name": "UI/UX Design",
+      "group": "Creative & 3D",
+      "hue": 288,
+      "weight": 2.4
+    },
+    {
+      "name": "Git",
+      "group": "Software & Web",
+      "hue": 128,
+      "weight": 2.4
+    },
+    {
+      "name": "Blender",
+      "group": "Creative & 3D",
+      "hue": 316,
+      "weight": 2.3
+    },
+    {
+      "name": "Cascading Style Sheets (CSS)",
+      "group": "Software & Web",
+      "hue": 144,
+      "weight": 2.5
+    },
+    {
+      "name": "HTML5",
+      "group": "Software & Web",
+      "hue": 136,
+      "weight": 2.5
+    },
+    {
+      "name": "Arduino",
+      "group": "Hardware & Robotics",
+      "hue": 210,
+      "weight": 2.5
+    },
+    {
+      "name": "Scientific Research",
+      "group": "Leadership & Craft",
+      "hue": 48,
+      "weight": 2.6
+    },
+    {
+      "name": "C#",
+      "group": "Software & Web",
+      "hue": 230,
+      "weight": 2.2
+    },
+    {
+      "name": "Unity",
+      "group": "Software & Web",
+      "hue": 235,
+      "weight": 2.3
+    },
+    {
+      "name": "Firebase",
+      "group": "Software & Web",
+      "hue": 132,
+      "weight": 2.6
+    },
+    {
+      "name": "Software Engineering",
+      "group": "Software & Web",
+      "hue": 218,
+      "weight": 2.7
+    },
+    {
+      "name": "Robotics",
+      "group": "Hardware & Robotics",
+      "hue": 248,
+      "weight": 2.6
+    },
+    {
+      "name": "Lego Mindstorms",
+      "group": "Hardware & Robotics",
+      "hue": 252,
+      "weight": 2.3
+    },
+    {
+      "name": "Academic Writing",
+      "group": "Leadership & Craft",
+      "hue": 52,
+      "weight": 2.3
+    },
+    {
+      "name": "Video Editing",
+      "group": "Creative & 3D",
+      "hue": 268,
+      "weight": 2.5
+    },
+    {
+      "name": "Graphic Design",
+      "group": "Creative & 3D",
+      "hue": 320,
+      "weight": 2.6
+    },
+    {
+      "name": "Project Management",
+      "group": "Leadership & Craft",
+      "hue": 46,
+      "weight": 2.5
+    }
+  ],
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "Native or bilingual proficiency",
+      "code": "ع",
+      "accent": "#2ecc71",
+      "bg": "rgba(46, 204, 113, 0.12)",
+      "border": "rgba(46, 204, 113, 0.42)"
+    },
+    {
+      "name": "English",
+      "level": "Full professional proficiency",
+      "code": "EN",
+      "accent": "#58a6ff",
+      "bg": "rgba(88, 166, 255, 0.12)",
+      "border": "rgba(88, 166, 255, 0.42)"
+    },
+    {
+      "name": "Turkish",
+      "level": "Elementary proficiency",
+      "code": "TR",
+      "accent": "#ff6b6b",
+      "bg": "rgba(255, 107, 107, 0.12)",
+      "border": "rgba(255, 107, 107, 0.42)"
+    }
+  ]
+}

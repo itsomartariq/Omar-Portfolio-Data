@@ -1,0 +1,1508 @@
+[
+  {
+    "id": "welcome",
+    "type": "welcome",
+    "greeting": "",
+    "name": "DAE-V's little chungus world",
+    "bio": "& my LinkedIn posts for some reason....",
+    "ctaText": "click to go to my LinkedIn ->",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/"
+  },
+  {
+    "id": "li-7539772573232816129",
+    "type": "post",
+    "header": "Dec 18, 2026",
+    "title": "Upgrading the Turkish Vocab Website with GitHub Packages",
+    "text": "Salamün Aleyküm.\n\nRight after figuring out the GitHub storage trick, I went back and upgraded my Turkish vocabulary website, https://memorizeturkvocabandbeturk.web.app/\n\nBefore, all the vocabulary was bundled directly inside the website files on disk. Now instead of redeploying the whole site every time I want to add new words, the website just fetches modular vocabulary packages straight from my GitHub repo. I even put a guide file inside the repo so anyone or an AI can build a new package in the same format, like the Ankara University TÖMER A1 frequency-sorted package I made straight from the Yeni Hitit 1 textbook.\n\nAnd next up I'm going to be upgrading my interactive portfolio website with this same GitHub setup soon inşallah, if you haven't walked around it yet you can check it out at https://imomartariq.web.app/ <3\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_vocab_github_upgrade.webp",
+        "alt": "Upgraded Turkish Vocabulary Website"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539772573232816129/"
+  },
+  {
+    "id": "li-7539771518529007616",
+    "type": "post",
+    "header": "Dec 18, 2026",
+    "title": "Using GitHub as a Free Static Database for Study Sites",
+    "text": "Salamün Alekyüm.\n\nFollowing up on my last post about hitting a wall trying to host all those listening test audio files.\n\nI kept running into this same problem across my websites where I needed to store and serve a lot of data, like audio recordings or big vocabulary files, without wanting to pay for a database or cloud storage. Then it clicked that I could just upload all my static files and packages to a public GitHub repo and have my website fetch them straight from there.\n\nNow to be completely honest, yeah this is definitely a safety hazard if you're doing anything private or important, you should never use a public repo for user data or anything secret. But for these specific sites I'm building where I'm just giving free study stuff out to people or displaying public content that already exists anyway, it is honestly a LIFE SAVER.\n\nHere is one of the storage repos I made for it, https://github.com/itsomartariq/turkish-website-packages-storage-area, ignore the commit message from when I was panicking before Friday's exam XD.\n\nNext post I'll show how I upgraded my Turkish vocab website using this exact GitHub setup, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_github_db.webp",
+        "alt": "GitHub Static Packages Storage Repo"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539771518529007616/"
+  },
+  {
+    "id": "li-tomer-listening-20261218",
+    "type": "post",
+    "header": "Dec 18, 2026",
+    "title": "Ankara University TÖMER A1 Mock Listening Test Website",
+    "text": "Salamün Aleyküm.\n\nI had my Ankara University TÖMER A1 exam coming up and my listening preparation was pretty much nonexistent ;-;. I started practicing on https://speecher.org which I genuinely still recommend if you're learning Turkish, the passages are great, but the format didn't really look like the actual Ankara University TÖMER listening exam.\n\nSo under pure exam panic I ended up building my own mock listening test website modeled after the real TÖMER exam, https://tomerlistentesttmrwsendhelpplz.web.app/\n\nYes that is the actual title on the site too, \"i have turkish listening test tmrw please send hel-\" with a giant \"start random test :)\" button right over it XD. It has 50 mock exams with generated Turkish audio passages, Doğru/Yanlış and ordering questions where you can type straight on your keyboard, and you can click anywhere on the screen to write notes while listening.\n\nThe funny part is when I went to upload the website I hit a huge wall because all the audio files were way too big for normal free hosting, until I stumbled onto a GitHub trick that solved it completely. I'll talk about how I did that in the next post inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_tomer_listening.webp",
+        "alt": "Ankara University TÖMER Listening Test Website"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/recent-activity/all/"
+  },
+  {
+    "id": "li-7538204801541595136",
+    "type": "post",
+    "header": "Dec 14, 2026",
+    "title": "Yeni Dünya Vakfı International Students Gathering",
+    "text": "Salamün Aleyküm.\n\nA couple days ago at our dorm, Yeni Dünya Vakfı Şehit Ahmet Özsoy Erkek Öğrenci Yurdu, we had an international students meet and guidance gathering hosted by Yeni Dünya Vakfı Ankara Şubesi.\n\nGuests from the international board came to visit and talk with us, Kemal Kaya, Rıdvan Kurtaran, and Uğur Can Küçük, and I tried to speak up and share my thoughts too. We talked about some of the real problems students face here in Türkiye, and inşallah I will stay in contact with them to help out with events and development projects here in Türkiye.\n\nHopefully this turns into something that brings me a little closer to my goal of actually making the world a better place <3\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538204801541595136_1.webp",
+        "alt": "Yeni Dünya Vakfı Ankara meeting group photo"
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538204801541595136_2.webp",
+        "alt": "Yeni Dünya Vakfı International Students Gathering announcement"
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538204801541595136_3.webp",
+        "alt": "Omar Tariq at Yeni Dünya Vakfı dorm gathering"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538204801541595136/"
+  },
+  {
+    "id": "li-7538160132908748800",
+    "type": "post",
+    "header": "1h · Video Post",
+    "title": "AND HERE IT IS, my interactive portfolio website is finally...",
+    "text": "Salamün Aleyküm.\n\nAND HERE IT IS, my interactive portfolio website is finally live at https://lnkd.in/dsPMnu8g\n\nEverything I talked about in the last few posts is all inside, the TV pixel game, Dev Jr evolution, school buildings gallery, museum project wall, book of experiences, pyramid trophy conveyor, second-brain skills head, Egyptian passport visas, and the thinking cat at the very end XD.\n\nGo walk around it, spin the Earth, click stuff, and tell me which section is your favorite <3\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538160132908748800.webp",
+        "alt": "AND HERE IT IS, my interactive portfolio website is finally..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538160132908748800/"
+  },
+  {
+    "id": "li-7538159421449789440",
+    "type": "post",
+    "header": "1h",
+    "title": "Originally when building this portfolio I really wanted it...",
+    "text": "Salamün Aleyküm.\n\nOriginally when building this portfolio I really wanted it to stay up to date automatically by pulling my LinkedIn posts, projects, and profile sections straight through an API instead of copying updates over myself.\n\nSadly LinkedIn doesn't really give personal developers an open way to fetch all of their own profile sections like that, so we ended up building a local JSON database folder instead and having my AI agent update it whenever my LinkedIn changes.\n\nWould honestly be awesome if LinkedIn made a simple developer-friendly API for builders who just want to connect their own LinkedIn data to their personal portfolio sites.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538159421449789440.webp",
+        "alt": "Originally when building this portfolio I really wanted it..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538159421449789440/"
+  },
+  {
+    "id": "li-7538157144039297024",
+    "type": "post",
+    "header": "1h",
+    "title": "Looking at all these sections together before launching, I...",
+    "text": "Salamün Alekyüm.\n\nLooking at all these sections together before launching, I know my portfolio probably doesn't look \"traditional\" or super corporate.\n\nA CV is supposed to be clean, straightforward, normal fonts, straight to the facts. A portfolio though is supposed to show your character, your taste, and what you actually think is fun to build.\n\nYeah I built this with AI, but AI is never going to wake up on its own and suggest an Egyptian pyramid with industrial conveyor belts sliding out trophies XD, that part still has to come from you <3",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538157144039297024.webp",
+        "alt": "Looking at all these sections together before launching, I..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538157144039297024/"
+  },
+  {
+    "id": "li-7538157030918905856",
+    "type": "post",
+    "header": "1h",
+    "title": "One more behind-the-scenes post on the tiny details that...",
+    "text": "Salamün Aleyküm.\n\nOne more behind-the-scenes post on the tiny details that tied the portfolio together.\n\nMy poor thinking cat got booted from the Experiences section, then I tried putting him at the bottom with a joke quote about sliding into my emails which was also kinda unfunny XD, so I finally just left him sitting there wondering if you actually liked my stuff after scrolling the whole site, which honestly fits best.\n\nAlso after adding the header and footer, I realized mixing black, white, and vintage gold turned into a real aesthetic across the whole page, so we added floating particles, a pixel planet you can spin, a golden LinkedIn link, and shooting comets at the top -credit to AI for suggesting the comets tbh-.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538157030918905856.webp",
+        "alt": "One more behind-the-scenes post on the tiny details that..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538157030918905856/"
+  },
+  {
+    "id": "li-7538155624040292352",
+    "type": "post",
+    "header": "1h",
+    "title": "For Recommendations I genuinely had no clue what to put...",
+    "text": "Salamün Alekyüm.\n\nFor Recommendations I genuinely had no clue what to put there at first.\n\nI thought about plain cards, a normal book, yapping memes explaining everything, or just giving up on the section completely XD.\n\nThen it clicked to make it look like an Egyptian Passport sitting on a desk, and when you click it open, every recommendation inside is stamped on the pages like real travel visas. Turned out pretty sick honestly.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538155624040292352.webp",
+        "alt": "For Recommendations I genuinely had no clue what to put..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538155624040292352/"
+  },
+  {
+    "id": "li-7538155521900429312",
+    "type": "post",
+    "header": "1h",
+    "title": "This Skills section was actually one of the very first ideas...",
+    "text": "Salamün Aleyküm.\n\nThis Skills section was actually one of the very first ideas I ever planned for the portfolio.\n\nI took a photo by accident and AI removed the background on just my head and it ended up looking pretty cool on its own, so now when you click my head, all my skills sprout outward in lines like an Obsidian second-brain graph.\n\nI also tucked my Languages right inside the same graph because sadly I'm not multilingual enough to fill a whole section with 200 languages on its own ;-; XD.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538155521900429312.webp",
+        "alt": "This Skills section was actually one of the very first ideas..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538155521900429312/"
+  },
+  {
+    "id": "li-7538154716292157440",
+    "type": "post",
+    "header": "1h",
+    "title": "For licenses, certificates, and awards, my first idea was...",
+    "text": "Salamün Aleyküm.\n\nFor licenses, certificates, and awards, my first idea was just a moving conveyor belt carrying my trophies and certificates across the screen so you could click any of them.\n\nThen my friend suggested adding an Egyptian pyramid instead, so I didn't pick one over the other, I literally mixed both together.\n\nNow there is an Egyptian pyramid with industrial conveyor belts moving out packages that hold my trophies and certificates XD, definitely one of my favorite sections on the whole site.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538154716292157440.webp",
+        "alt": "For licenses, certificates, and awards, my first idea was..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538154716292157440/"
+  },
+  {
+    "id": "li-7538154547286958080",
+    "type": "post",
+    "header": "1h",
+    "title": "So for Experiences I originally threw a thinking-cat meme...",
+    "text": "Salamün Alekyüm.\n\nSo for Experiences I originally threw a thinking-cat meme next to it, and then my friend straight up told me it was cringe ;-;\n\nLater while walking and thinking about how to fix it, I remembered an internet meme template and swapped in four different versions of me alongside an animated book you can flip through page by page.\n\nJust to keep it 100% honest XD, the artist one is AI, the engineer one just has an AI hard hat stuck on my head, and the other two photos are totally real except the laptop in the third one. If anyone wants to donate so I can actually buy that laptop hmu :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538154547286958080.webp",
+        "alt": "So for Experiences I originally threw a thinking-cat meme..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538154547286958080/"
+  },
+  {
+    "id": "li-7538153848922587136",
+    "type": "post",
+    "header": "1h",
+    "title": "For the Projects section I wanted it to feel like walking...",
+    "text": "Salamün Aleyküm.\n\nFor the Projects section I wanted it to feel like walking into a museum looking at framed pieces on a wall, with my little cutout standing in front admiring them.\n\nQuick note, the project images showing in this screenshot are just placeholders from while I was setting up the wall before syncing my real LinkedIn projects. Most of my actual project photos were taken years before I ever thought about building a portfolio website, so not everything had clean screenshots or nice wide photos ;-;\n\nSo we set up frames that fill the wall automatically with real photos where I have them and custom generated vintage patterns when a project doesn't have a picture yet XD.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538153848922587136.webp",
+        "alt": "For the Projects section I wanted it to feel like walking..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538153848922587136/"
+  },
+  {
+    "id": "li-7538153697713917952",
+    "type": "post",
+    "header": "1h",
+    "title": "Moving down to the Education section, instead of just...",
+    "text": "Salamün Aleyküm.\n\nMoving down to the Education section, instead of just putting plain text cards, I put the actual school buildings I went to and played around with how they sit on the page.\n\nI wrote out my own story underneath for each chapter, and gave my highschool Alexandria STEM School its own framed wall of memories with old photos hung up behind it <3\n\nEven if someone only skims the page, it actually feels like my own school history instead of another bullet list.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538153697713917952.webp",
+        "alt": "Moving down to the Education section, instead of just..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538153697713917952/"
+  },
+  {
+    "id": "li-7538153038822301696",
+    "type": "post",
+    "header": "2h",
+    "title": "For the stuff inside the TV game, I thought about explaining...",
+    "text": "Salamün Alekyüm.\n\nFor the stuff inside the TV game, I thought about explaining everything about Dev Jr inside big posters on the screen, then realized cramming walls of text into a tiny game gets messy fast.\n\nSo instead I put my actual LinkedIn posts right inside the game world so you can walk up and open them there, and right next to the TV I put a little Pokemon-style evolution showcase for my mascot DAE-V.\n\nSadly I didn't have every single old drawing saved from years ago, just the sprites that survived on my laptop, so it cycles through those from earliest to latest and honestly looks pretty cool.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538153038822301696.webp",
+        "alt": "For the stuff inside the TV game, I thought about explaining..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538153038822301696/"
+  },
+  {
+    "id": "li-7538152543219060736",
+    "type": "post",
+    "header": "2h",
+    "title": "I've been building my actual portfolio website, and before...",
+    "text": "Salamün Aleyküm.\n\nI've been building my actual portfolio website, and before dropping the link I want to walk through each part of it because a lot of weird ideas went into this.\n\nStarting from the top right under the intro, I had this small pixel-art game on my older site and brought it over, except this time I made sure not to dump giant heavy image files everywhere. Instead it just uses scaled pixel art so the whole thing stays light and loads fast.\n\nI also didn't want the game taking over the entire screen, so I put it inside a retro TV frame with knobs and antennas so there's actually room left on the page for the rest of the sections :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538152543219060736.webp",
+        "alt": "I've been building my actual portfolio website, and before..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538152543219060736/"
+  },
+  {
+    "id": "li-7538144259225546752",
+    "type": "post",
+    "header": "2h",
+    "title": "Here is a quick before and after of the Turkish vocabulary...",
+    "text": "Salamün Aleyküm.\n\nHere is a quick before and after of the Turkish vocabulary website before vs after I started giving my AI actual frontend design skills.\n\nThe left side is what AI gave me by default when I just asked for a clean web app, plain white dashboard boxes, a crowded sidebar, generic buttons. It worked fine, but it looked like every default AI site ever made.\n\nOn the right is the exact same flashcard engine after I loaded real design skills into my AI so it actually had a style guide to follow instead of guessing, warm paper background, Turkish fez colors, nicer typing boxes, a clean dark mode, and way less clutter on the screen so you just focus on the word.\n\nHonestly the biggest thing I learned with AI coding lately is that the logic isn't even the hard part anymore, giving the AI good taste and design rules changes the whole feel of what it builds <3\n\nuntil then, stay hooked.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538144259225546752.webp",
+        "alt": "Here is a quick before and after of the Turkish vocabulary..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538144259225546752/"
+  },
+  {
+    "id": "li-7538143766453428224",
+    "type": "post",
+    "header": "2h",
+    "title": "For anyone wondering where the 6,000+ words on the Turkish...",
+    "text": "Salamün Alekyüm.\n\nFor anyone wondering where the 6,000+ words on the Turkish vocab site actually came from, I definitely didn't sit there typing them one by one XD.\n\nI had a big 9,000-word Turkish vocabulary PDF and the three Ankara TÖMER Yeni Hitit textbooks sitting in my folder as normal PDFs. So I used Microsoft MarkItDown on the big vocab book and a PDF parser script on the Yeni Hitit books to convert everything into clean text files first, even letting AI check and fix the scanned pages that came out messy.\n\nAfter that I had Python clean up the broken lines, remove duplicate words, and organize every word into topics and levels following our actual TÖMER chapters so the website could just read two clean JSON files without needing any server or API.\n\nAlways automate pulling the data once instead of copying vocab lists by hand.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538143766453428224.webp",
+        "alt": "For anyone wondering where the 6,000+ words on the Turkish..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538143766453428224/"
+  },
+  {
+    "id": "li-7538143095373062144",
+    "type": "post",
+    "header": "2h · Video Post",
+    "title": "I've been taking TÖMER Turkish classes here in Ankara, and I...",
+    "text": "Salamün Aleyküm.\n\nI've been taking TÖMER Turkish classes here in Ankara, and I noticed pretty quickly that my grammar was moving along fine, but my vocabulary was holding everything back.\n\nI tried https://elon.io/ for a bit and honestly really liked how their flashcards work, big shout-out to them for that, having to actually type words from memory instead of just flipping cards makes way more sense. So I ended up building my own Turkish vocabulary website around that idea so it follows my actual TÖMER textbooks.\n\nIt has over 6,000 words from the books sorted by topic and level, smart flashcards that bring words back right before you forget them, Turkish letter buttons for quick typing, a search tab, voices that still work offline, and a quick sync code if you switch devices. We used a bunch of fancy scheduling and voice stuff under the hood -idr half the technical names anymore XD but I remember planning all of it with my AI-, and I also put a shout-out link to https://elon.io/ at the bottom because their site gave me the idea.\n\nIf you're learning Turkish or just curious to try it, here's the live site https://lnkd.in/dHmeD384\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538143095373062144.webp",
+        "alt": "I've been taking TÖMER Turkish classes here in Ankara, and I..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538143095373062144/"
+  },
+  {
+    "id": "li-7538109167895535617",
+    "type": "post",
+    "header": "4h",
+    "title": "Following up on my last post about letting AI edit my TOEFL...",
+    "text": "Salamün Alekyüm.\n\nFollowing up on my last post about letting AI edit my TOEFL video from raw camera footage, here is the actual stack of skills that turns a coding agent into a real video editor.\n\nInstead of relying on one prompt, you split the job into specialized skills that work together.\n\nFirst is ffmpeg-skill for all the real footage work, probing resolution and fps, cutting silences cleanly, normalizing audio loudness, recording or compositing B-roll, and generating contact sheets so the AI can visually inspect its own edit before exporting.\n\nSecond is an agent-native motion graphics layer. I used HyperFrames by HeyGen, which lets the AI write animated overlays, kinetic captions, evidence zoom-ins, and transitions in plain HTML, CSS, and GSAP and render them deterministically to video. Remotion is another solid option if you prefer React and TypeScript.\n\nThird are the craft skills that stop the edit from looking robotic, dedicated skills for caption styling, smooth scene transitions, and motion pacing, all tied together under one unified video editing skill so the agent knows which tool to call at each step.\n\nI put the whole 4-stage pipeline and skill setup into the graphic below so anyone using Antigravity, Claude Code, or Cursor can try it out on their own recordings.\n\nHopefully this helps someone ship more videos without spending ten hours in an editor inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538109167895535617.webp",
+        "alt": "Following up on my last post about letting AI edit my TOEFL..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538109167895535617/"
+  },
+  {
+    "id": "li-7538108940593557504",
+    "type": "post",
+    "header": "4h",
+    "title": "Honestly the real reason I even had the motivation to put...",
+    "text": "Salamün Aleyküm.\n\nHonestly the real reason I even had the motivation to put the whole TOEFL post together was the video.\n\nIn the past when people talked about AI video, it was always generating fake AI clips and then editing them yourself. This time I did the exact reverse. I sat down, recorded myself talking on camera like normal, and made the AI edit the entire video for me.\n\nIt cut out the silences, synced my talking head into picture-in-picture, zoomed into the exact redacted emails as I talked about them, animated the timeline cards and captions, recorded live B-roll of the website, mixed the background audio, and even generated the thumbnail.\n\nBeing able to just hit record and hand the whole edit to an AI makes shipping videos way faster and honestly opens up a whole new world of what one person can put out. In the next post inşallah I'll share the exact skills and setup I used to turn my AI into a real video editor.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538108940593557504.webp",
+        "alt": "Honestly the real reason I even had the motivation to put..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538108940593557504/"
+  },
+  {
+    "id": "li-7538103064264806400",
+    "type": "post",
+    "header": "5h",
+    "title": "Besides automating the redaction for my TOEFL case, the...",
+    "text": "Salamün Alekyüm.\n\nBesides automating the redaction for my TOEFL case, the other thing I used AI for was building the actual evidence website https://lnkd.in/dTi3isqr\n\nWhen you have 83 days of back-and-forth emails with support queues, nobody is going to read a giant wall of screenshots on social media. So I had the AI help me design and build a clean chronological website on Firebase Hosting with direct linking to all 19 redacted PDFs, highlighted contradictions, and a quick case ledger at the top so anyone can verify the exact timestamps in thirty seconds.\n\nHaving a single clean link instead of scattered screenshots makes a huge difference when you want people to actually check the proof themselves.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538103064264806400.webp",
+        "alt": "Besides automating the redaction for my TOEFL case, the..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538103064264806400/"
+  },
+  {
+    "id": "li-7538101989977747456",
+    "type": "post",
+    "header": "5h",
+    "title": "A couple days ago I posted about my TOEFL refund case here ...",
+    "text": "Salamün Aleyküm.\n\nA couple days ago I posted about my TOEFL refund case here https://lnkd.in/dAVVYZNn and linked all 19 emails at https://lnkd.in/dTi3isqr\n\nOne part people didn't see behind the scenes was how much sensitive info was buried inside those 19 Gmail PDFs, passport scans, ID verification QR codes, ETS IDs, case numbers, phone numbers, and email addresses. Doing all of that manually one page at a time would have taken hours and I still would have missed a hidden line somewhere ;-;\n\nSo I used AI to automate the entire redaction pipeline in Python with PyMuPDF. One script searches every literal and regex pattern plus specific image bounding boxes for passport scans and QR codes, strips all PDF metadata, and flattens every page so there isn't even a hidden copyable text layer left behind. Then a second verification script checks all 19 output PDFs automatically to make sure zero sensitive tokens leaked anywhere.\n\nAutomation isn't just for big apps, sometimes it is literally what lets you publish receipts safely in minutes instead of wasting a whole afternoon blurring screenshots by hand XD.\n\nIf you haven't seen the full TOEFL timeline yet you can check it out on the site above, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7538101989977747456.webp",
+        "alt": "A couple days ago I posted about my TOEFL refund case here ..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538101989977747456/"
+  },
+  {
+    "id": "li-7537159260019777536",
+    "type": "post",
+    "header": "2d · Video Post",
+    "title": "TOEFL TOOK MY MONEY AND I NEED YOUR HELP",
+    "text": "[ TOEFL TOOK MY MONEY AND I NEED YOUR HELP ]\n\nSalamün Aleyküm.\n\nI don't usually post stuff like this here, but I've been dealing with ETS and TOEFL for almost three months now and I'm honestly tired of being bounced around in circles.\n\nBack in September I paid $161.24 for a TOEFL iBT Home Edition test, did the ID verification they asked for, and got an email saying thank you for verifying your identity. two hours later they cancelled my test because my account name didn't match my passport name, even though the cancellation email itself literally printed my full 48 character passport name. their own support later admitted their portal caps names at 30 characters and they can't update it.\n\nThey promised me a refund in writing that same night. Since then I've been sent back and forth between TOEFL support and their Office of Testing Integrity, addressed twice as \"Nina Silva Bastos\" with a refund supposedly settled in September 2025 -a whole year before I even bought the test-, ignored on follow-ups, and finally they replied saying the decision is final and no refund is applicable.\n\nI put all 19 emails in chronological order with personal info redacted so anyone can read the exact timestamps and contradictions themselves: https://lnkd.in/dp4MG9Nh\n\nI'm sharing this here so it doesn't just get buried in a support inbox, and if anyone else had their test cancelled over a name length limit or is waiting on a refund from ETS, feel free to share what happened with you too ;-;\n\nI posted the video on YouTube too if you want to check it out.\nhttps://lnkd.in/d667iJNa",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7537159260019777536/"
+  },
+  {
+    "id": "li-7536845293800206336",
+    "type": "post",
+    "header": "3d · Repost",
+    "title": "Repost: A lot of students treat an internship like a little break...",
+    "text": "[Reposted on LinkedIn]\n\nA lot of students treat an internship like a little break once they sign the offer. They coast through the term and wait until the last week to think about resume building, instead of extracting everything they can from the experience while they're actually in it. By the time the term ends, they only have a broad description of what they shipped rather than what their work accomplished. That leads to weaker points, vague bullets, and no idea how to quantify their work.\n\nIf you're starting a winter internship in January, or trying to figure out how to measure your work, two habits did most of the heavy lifting for me.\n\nFirst, ask your PM or manager what a project is actually worth while you're building it. How many users does it touch, what does it unlock, or how much time does it save? During my internship at Amazon, I built an agent to automate updates for Amazon Books. I only knew it cut over an hour per change and saved 60+ developer-hours a month (roughly 0.25–0.5 headcount) because I asked my manager and tech leads how often those updates happened and what the project's main impact was, then did the math myself. Every number on my resume came from just simply asking.\n\nSecond, bring a 3-line doc to every 1:1 with your manager: what I shipped, what I'm blocked on, and how I plan to unblock myself. It makes your manager's job easier during the term, and by the end of four months, that running doc becomes your exact list of accomplishments for your resume and interviews.\n\nGood resume building happens during the internship, not the night before applications open.\n\nPlugging my guide again lol. I broke down more of what to actually do once you land an internship here:\nhttps://mfagzy.s.gy/wVEg6k",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536845293800206336.webp",
+        "alt": "Repost: A lot of students treat an internship like a little break..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536845293800206336/"
+  },
+  {
+    "id": "li-7536740657537806336",
+    "type": "post",
+    "header": "3d · Repost",
+    "title": "Repost: I almost got a $6,000/month job offer. Instead, I got a free...",
+    "text": "[Reposted on LinkedIn]\n\nI almost got a $6,000/month job offer. Instead, I got a free cybersecurity challenge. \n\nToday morning, a client contacted me, offering a six-month contract as a Blockchain & Smart Contract Engineer.\n\nEverything sounded promising:\n→ $4,500–$6,000 per month.\n→ A long-term collaboration.\n→ A paid technical assessment.\n\nThen came the technical test. \n\nBefore executing anything, I decided to inspect the repository and its hidden files.\nSurprise! Three malicious Git hooks designed to download and execute remote scripts on my computer:\n\n• pre-commit\n• pre-push\n• post-checkout\n\nImagine getting hacked just by switching a Git branch during a technical interview. \nAlhamdulillah, nothing was executed.\n\nI'm grateful for my background in cybersecurity and software engineering, and especially for the strong technical fundamentals I developed at 1337 Coding School (42 Network).\nUnderstanding how things work behind the scenes is much more important than simply knowing how to code.\n\n A friendly warning to freelancers and developers:\n\nNever blindly execute a technical assessment.\nInspect hidden files and Git hooks.\nReview dependencies and installation scripts.\nUse isolated environments for untrusted projects.\nVerify the identity of your potential clients.\n\nA high-paying opportunity should never make you forget basic security practices.\n\nStay curious, stay vigilant, and never let money override your security instincts.\n\nThe best technical test is sometimes the one you refuse to execute.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536740657537806336.webp",
+        "alt": "Repost: I almost got a $6,000/month job offer. Instead, I got a free..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536740657537806336/"
+  },
+  {
+    "id": "li-7536467203810955265",
+    "type": "post",
+    "header": "4d · Repost",
+    "title": "Repost: Nobody becomes a senior engineer overnight",
+    "text": "[Reposted on LinkedIn]\n\nNobody becomes a senior engineer overnight.\n\nEvery senior I respect started as a junior who got a chance. Someone gave them a small task, watched them break something, and let them fix it. That mess was the training.\n\nNow a lot of companies are handing those small tasks to AI. It looks smart on a spreadsheet. The junior salary disappears, the work still gets done, and the quarter looks great.\n\nBut think about what actually vanished. Not a salary line. The pipeline.\n\nIn five years, those same companies will go looking for experienced people to lead their teams. They will post the roles, interview for months, and wonder why nobody is available. The answer will be simple. They stopped growing them.\n\nAI can write the code. It cannot become the person who knows why the code should not be written that way. That judgment only comes from years of being wrong in a safe environment.\n\nThe companies that keep hiring and training juniors, with AI as a tool and not a replacement, will own the senior talent market of 2031.\n\nThe rest will be competing for the same few people and paying whatever it takes.\n\nAre companies cutting junior roles saving money, or just borrowing against their own future?\n\n#AI #Hiring #FutureOfWork #SoftwareEngineering #Leadership #TalentDevelopment",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536467203810955265.webp",
+        "alt": "Repost: Nobody becomes a senior engineer overnight"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536467203810955265/"
+  },
+  {
+    "id": "li-7536794298051284992",
+    "type": "post",
+    "header": "3d",
+    "title": "When I wanted to post all the websites and web apps I built...",
+    "text": "Salamün Alekyüm.\n\nWhen I wanted to post all the websites and web apps I built during Grade 12, I realized recording clean demos for more than ten different sites manually with OBS was going to take forever ;-;\n\nSo instead of recording them myself, I had my AI agent open each live website in a browser, click through the buttons, test out the quizzes and features like a real user, and record the whole run automatically into ready-to-upload demo videos.\n\nEven for my WhatsApp Web translator extension where I didn't want to leak anyone's real chats, we spun up a realistic mock chat page, ran the real extension code on it, and let the agent record every feature cleanly from start to finish.\n\nIf you have a backlog of projects sitting on your laptop just because recording demos feels tedious, automating the browser walkthroughs with an agent makes it way faster to actually ship and share your work.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536794298051284992/"
+  },
+  {
+    "id": "li-7536791061013295104",
+    "type": "post",
+    "header": "3d",
+    "title": "After finishing my linkedin overhaul I realized I didn't...",
+    "text": "Salamün Aleyküm.\n\nAfter finishing my linkedin overhaul I realized I didn't want my profile to go stale again every time I post something new, so I built a reusable AI skill called /affect-linkedin-accordingly.\n\nWhenever I publish a new post or hand the agent a post I wrote, it checks whether the post is a real project, an award, a certificate, volunteering, a role change, a publication, or just nothing important like an opinion or daily update.\n\nIf it is nothing important it leaves my profile alone. If it actually matters, it reads my live linkedin first so it doesn't duplicate anything, then updates only the matching sections in my own plain voice with real screenshots or files attached, no hype and no random filler skills.\n\nI turned the skill into a clean PDF attached below so anyone using Antigravity, Claude Code, Cursor, or another AI agent can copy it and adapt it for their own linkedin workflow.\n\nHopefully it helps someone out inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536791061013295104.webp",
+        "alt": "After finishing my linkedin overhaul I realized I didn't..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536791061013295104_2.webp",
+        "alt": "After finishing my linkedin overhaul I realized I didn't..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536791061013295104/"
+  },
+  {
+    "id": "li-7536790284454682624",
+    "type": "post",
+    "header": "3d",
+    "title": "A lot of people keep all their projects, certificates,...",
+    "text": "Salamün Aleyküm.\n\nA lot of people keep all their projects, certificates, papers, and photos scattered across random folders on their laptop and never end up putting them on linkedin because doing it manually takes days.\n\nSo I tried a different approach. I gave my AI agent access to my local folders, my CV, my old admission documents, and my linkedin in the browser, and had it go through everything first.\n\nStep one was publishing all the projects I had sitting in my folders so they wouldn't get lost. Step two was letting the agent read all of those posts plus my actual files and overhaul the rest of my profile accordingly, experience, education, certificates, publications, skills, and every single project with real photos and PDFs attached.\n\nYou still have to review what it writes so it doesn't overhype you or add filler skills, but letting an agent mine your real files first saves an insane amount of time and catches stuff you completely forgot you even built XD.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536790284454682624/"
+  },
+  {
+    "id": "li-7536789411758465024",
+    "type": "post",
+    "header": "3d",
+    "title": "Quick note as of December 10, 2026, the efficiency of the...",
+    "text": "Salamün Alekyüm.\n\nQuick note as of December 10, 2026, the efficiency of the new Gemini 4 models is genuinely wild.\n\nOver the last couple weeks I used them inside Antigravity to overhaul my entire linkedin from scratch, organize dozens of projects, sort local files, clean up skills, and run long browser workflows with orchestrator mode, and all of that together only ate about two weeks worth of credits.\n\nGetting that much real multi-step work done without burning through a crazy budget changes what a student can actually automate on their own. Whatever happens next with AI pricing and models, as of December 10, 2026 this setup has been super efficient for me Alhamdullilah.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536789411758465024/"
+  },
+  {
+    "id": "li-7536788785414594561",
+    "type": "post",
+    "header": "3d",
+    "title": "A couple months ago I posted about treating linkedin like a...",
+    "text": "Salamün Aleyküm.\n\nA couple months ago I posted about treating linkedin like a digital journal instead of dumping everything last minute for a scholarship, and recently I actually put that idea into practice using AI.\n\nThe problem with letting AI write posts for you is that it immediately sounds like AI, corporate hooks, random emojis, and fake hype. So instead of prompting it from scratch every time, I opened Antigravity, gave it browser access to my linkedin, and had it read through every single post I ever wrote to study my exact tone, punctuation, capitalization, and habits.\n\nThen I had it turn all of that into a reusable skill file that mimics how I actually write.\n\nHere is the real trick though, whenever you draft a new post using that skill and you end up changing a few lines yourself, don't just move on. Tell the AI to take the edits you made and turn them into general rules inside the skill. After a few posts it stops making the same mistakes and gets way closer to your actual voice.\n\nIf you use AI agents for writing or documenting your projects, try building a living skill instead of repeating the same prompt every time.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536788785414594561/"
+  },
+  {
+    "id": "li-7536777102478569472",
+    "type": "post",
+    "header": "3d · Repost",
+    "title": "Repost: The cheapest model per token isn't always the cheapest per task",
+    "text": "[Reposted on LinkedIn]\n\nThe cheapest model per token isn't always the cheapest per task.\nThat's the first of 3 common myths about cutting an LLM bill.\n\n1. \"A smaller model is always cheaper.\"\nExample: a small model costs one-fifth as much per call. It needs 3 tries per task, and half the tasks still get handed to the big model. That's 3 × 0.2 + 0.5 × 1 = 1.1, versus 1.0 for the big model alone.\nMeasure cost per finished task, not per token. Then route the easy steps to the small model.\n\n2. \"Every call must be real-time.\"\nNightly reports, document tagging and evaluation runs don't need an answer in seconds. Anthropic's Message Batches API and Azure OpenAI's Global Batch both charge 50% less, with a 24-hour target. Anthropic says most batches finish in under an hour.\n\n3. \"Input tokens are the bill.\"\nOn Claude's current price list, an output token costs 5× an input token, on every current model. Ask for short, structured answers, set a max token limit, and don't make the model repeat its input back.\n\nSavings stack, too: Anthropic's batch discount combines with prompt caching.\n\nThe bill gets smaller when you measure the whole task, not the price tag.\n\nWhich of these have you seen in a real project?\n\n#LLM #AgenticAI #CostOptimization #AIEngineering #Azure",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536777102478569472.webp",
+        "alt": "Repost: The cheapest model per token isn't always the cheapest per task"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536777102478569472/"
+  },
+  {
+    "id": "li-7532739688541917185",
+    "type": "post",
+    "header": "2w · Repost",
+    "title": "Repost: تخيلوا تصحوا يوم تلاقوا كل النجوم دول بيقولولكم: يلا ننزل...",
+    "text": "[Reposted on LinkedIn]\n\nتخيلوا تصحوا يوم تلاقوا كل النجوم دول بيقولولكم: يلا ننزل نصلي الفجر! \n\nمش عارف أنا بحلم ولا ممكن أشوف اليوم ده فعلًا! \nيا سلام لو الدعاة والفنانين ونجوم الكرة اتحدوا لدعم مبادرة «انزل صلّي الفجر».\n\nتخيلوا حجم التأثير لو كل واحد من المشاهير دول دعم المبادرة بكلمة أو فيديو قصير!\nنجوم الكرة والفنانين عندهم جماهير كبيرة، وكلمتهم بتوصل لشرائح مختلفة من المجتمع، خصوصًا الشباب.\n\nممكن رسالة بسيطة من نجم محبوب تكون سبب في تشجيع آلاف الشباب على المحافظة على صلاة الفجر، أو إن حد ياخد أول خطوة ويبدأ يصلي في المسجد.\nمش كل تأثير محتاج إعلان أو حملة كبيرة.. أحيانًا كلمة صادقة من شخص مؤثر ممكن تكون سبب في تغيير حياة إنسان.\n\nالدال على الخير كفاعله. \n\nإيه رأيكم؟ مين من المشاهير تتمنوا يكون أول الداعمين للمبادرة؟\n\n#انزل_صلي_الفجر #رجال_الفجر #رؤية_سعيد",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7532739688541917185.webp",
+        "alt": "Repost: تخيلوا تصحوا يوم تلاقوا كل النجوم دول بيقولولكم: يلا ننزل..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7532739688541917185/"
+  },
+  {
+    "id": "li-7536684992475586560",
+    "type": "post",
+    "header": "4d",
+    "title": "I just wanted here to shout out elon.io. My friend gave me...",
+    "text": "Selamün Aleyküm.\n\nI just wanted here to shout out elon.io. My friend gave me this website as a referral and he said it's very good for learning Turkish. When I entered I didn't just find Turkish, but tens and tens of other languages, and the website's methodology and how it works is like, really one of the best I have seen.\n\nAnother shout out to Erik Gerrits, the underrated creator of this website. Thanks a lot for making learning languages free & easier for all of us!\n\nand like, we need to help him keep this thing free guys.\nso anybody who has the money, we would love if you help keep it alive.\nhttps://elon.io/membership\n\nAbu Mas’ud reported: The Prophet, peace and blessings be upon him, said, “Whoever guides someone to goodness will have a reward like one who did it.”",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536684992475586560.webp",
+        "alt": "I just wanted here to shout out elon.io. My friend gave me..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536684992475586560/"
+  },
+  {
+    "id": "li-7536679245972992000",
+    "type": "post",
+    "header": "4d",
+    "title": "I was actually going to fall for this if it appeared to me,...",
+    "text": "I was actually going to fall for this if it appeared to me, thanks a lot man.\n\nStop calling a paid Google Form an \"internship.\"\n\nShoutout to System Bytes for giving us a masterclass in how predatory \"virtual internship\" funnels operate in 2026.\n\nIf you’re a student looking for tech experience, here is the exact playbook they just ran—so you never fall for it:\n\nStep 1: The Mass \"Acceptance\" Email\nBlast the exact same \"Congratulations on taking the next step!\" email to 200+ applicants at once—leaving everyone’s email addresses exposed in the To: field—just to funnel everyone into a WhatsApp group.\n\nStep 2: The \"Stipend\" Bait\nPromise a \"performance-based stipend\" for \"selected interns\" at the end of the program. Translation: zero guaranteed pay, vague evaluation criteria, and a convenient excuse to pay nobody.\n\nStep 3: Hide the Price Tag\nAnnounce that \"Final Registration\" is open with \"limited seats\" on a \"First Come, First Served\" basis—while conveniently leaving the actual fee out of the announcement so you have to click into the Google Form to find out you're paying to work.\n\nStep 4: Artificial Panic\nSpam the group every few hours with \"Only 2 days left!\", \"Only serious and committed candidates should apply!\", and \"Upload your payment screenshot before the deadline to secure your seat!\"\n\nLet’s be brutally clear:\nIf a company needs your money to cover \"operational expenses\" before handing you an automated Offer Letter, you are not an intern. You are the customer.\n\nReal engineering teams don't sell seats to work for them. And recruiters can spot a pay-for-PDF certificate from a mile away—it adds zero credibility to a CV.\n\nTo every student grinding to break into AI, ML, and Software Engineering: keep your money. Build real projects, push code to GitHub, enter hackathons, and stop funding fake corporate cosplay.\n\n#TechCareers #Internships #Students #PakistanTech #MachineLearning #CareerAdvice #ScamAlert",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536679245972992000/"
+  },
+  {
+    "id": "li-7536260701120659457",
+    "type": "post",
+    "header": "5d",
+    "title": "Wanted to also share the actual research paper me and my...",
+    "text": "Salamün Aleyküm.\n\nWanted to also share the actual research paper me and my friend Zyad Mohamed wrote for Hamada, our solar powered automated irrigation assistant for Cairo Water Week 2025 and the Alexandria University Faculty of Science conference.\n\nWe built the physical solar pump setup, modeled a 3D Unity simulation for it, and hooked it up to an AI scheduler that plans irrigation from light and battery readings. Uploading the full PDF here so anyone who wants to read through the details or the results can flip through it directly.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536260701120659457.webp",
+        "alt": "Wanted to also share the actual research paper me and my..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536260701120659457_2.webp",
+        "alt": "Wanted to also share the actual research paper me and my..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536260701120659457_3.webp",
+        "alt": "Wanted to also share the actual research paper me and my..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536260701120659457_4.webp",
+        "alt": "Wanted to also share the actual research paper me and my..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536260701120659457_5.webp",
+        "alt": "Wanted to also share the actual research paper me and my..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536260701120659457/"
+  },
+  {
+    "id": "li-7536166119825661952",
+    "type": "post",
+    "header": "5d",
+    "title": "While organizing my files from the Turkiye Scholarships...",
+    "text": "Salamün Alekyüm.\n\nWhile organizing my files from the Turkiye Scholarships application and updating my profile today, I came across the recommendation letters that my teachers, mentors, and people I worked with wrote for me, and I really wanted to save them here and thank them properly.\n\nA huge thank you to Dr. Rasha Ramadan from the Alexandria Water Company after commissioning me to build their AI HR assessment tool, Eng. Samir Mohamed from Petronovo Petroleum Services for trusting me with design work when I was still so young, Dr. Wafaa Gomaa and Ms. Noura Said from STEM Alexandria who taught and supported me through highschool, and my robotics instructor Eng. Ahmed Abo El-Ela at Ibdaa Academy.\n\nI hid their personal phone numbers and emails on the papers before uploading so nobody spams them XD, and I also attached each letter to its place on my profile so they don't get lost.\n\nAlhamdullilah for every single person Allah put in my path to teach me or give me a chance when I was just a kid trying things out. May Allah reward all of them with goodness <3\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536166119825661952.webp",
+        "alt": "While organizing my files from the Turkiye Scholarships..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536166119825661952_2.webp",
+        "alt": "While organizing my files from the Turkiye Scholarships..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536166119825661952_3.webp",
+        "alt": "While organizing my files from the Turkiye Scholarships..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536166119825661952_4.webp",
+        "alt": "While organizing my files from the Turkiye Scholarships..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536166119825661952/"
+  },
+  {
+    "id": "li-7536164674254438400",
+    "type": "post",
+    "header": "5d",
+    "title": "Back when I was applying to scholarships earlier this year,...",
+    "text": "Salamün Aleyküm.\n\nBack when I was applying to scholarships earlier this year, I only had my Grade 10 and 11 transcript which was around 3.82, and I never actually posted what happened at the end of Grade 12.\n\nAlhamdullilah, on my official STEM Alexandria highschool diploma, I graduated with a full 4.0 out of 4.0 GPA, 100 out of 100 across every single subject.\n\nAnyone who went through STEM G12 knows how stressful those final months, URTs, and capstones get ;-; Honestly none of this was me being a genius or anything, it was purely Allah's grace first and foremost, then my parents' prayers and sacrifices, our teachers, and the friends and brothers who studied and survived dorm life right next to me.\n\nI blurred out my national ID and seat numbers so nobody steals my identity XD, im mainly saving this here on linkedin as a memory and a reminder to always say Alhamdullilah.\n\nHopefully great years are ahead inşallah, thanks for reading <3",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7536164674254438400.webp",
+        "alt": "Back when I was applying to scholarships earlier this year,..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536164674254438400/"
+  },
+  {
+    "id": "li-7536132681928011776",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "Living in Turkiye and juggling Turkish dorm chats, Arabic...",
+    "text": "Salamün Aleyküm.\n\nLiving in Turkiye and juggling Turkish dorm chats, Arabic conversations with friends back home, and everything else on whatsapp got me tired of copying and pasting messages into a translator all day ;-; So I built a chrome extension for WhatsApp Web and finally put it up on the chrome web store.\n\nInstead of giving robotic textbook translations, it keeps street slang and dialects -especially Egyptian Arabic and Turkish-, remembers the target language per chat, translates what you type with Ctrl+Enter before sending, and lets you save custom word corrections if you want a specific phrase translated your way. You can also hook up Groq, OpenRouter, OpenAI, Gemini, Chrome built-in AI, or Google Translate in whatever fallback order you like, or just turn on auto-translate and let it run quietly inside the bubbles.\n\nI recorded this on a demo page so I don't leak anyone's real chats XD You can check it out on the chrome web store here https://lnkd.in/dmYvFxhE\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536132681928011776/"
+  },
+  {
+    "id": "li-7536088346511454208",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "One of the coolest things I got to build was this AI HR...",
+    "text": "Salamün Aleyküm.\n\nOne of the coolest things I got to build was this AI HR assessment system commissioned by the Alexandria Water Company.\n\nA candidate fills out their profile and personal background questions, then an AI generates a tailored 15-question stress and competency test mixing multiple-choice and essay questions, tracks their answers live, and produces a full psychological and professional evaluation report at the end.\n\nAlhamdullilah they liked the work enough to write me a recommendation letter too, really grateful for the opportunity <3\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536088346511454208/"
+  },
+  {
+    "id": "li-7536088043980582912",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "On our very last day as students at STEM Alexandria, me and...",
+    "text": "Salamün Aleyküm.\n\nOn our very last day as students at STEM Alexandria, me and my whole class recorded ourselves sending salawat on the Prophet -صلى الله عليه وسلم- and combined all of it into one video.\n\nI uploaded it onto this website, https://s26pbuh.web.app/, so it can stay preserved for a long time inşallah. You never know, maybe one day long after we all forget about it, somebody stumbles across it and reuploads it, and we all still get the reward.\n\nMay Allah accept it from all of us <3",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536088043980582912/"
+  },
+  {
+    "id": "li-7536087708234911745",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "I built this attendance system for my friend Momen for an...",
+    "text": "Salamün Aleyküm.\n\nI built this attendance system for my friend Momen for an event at Bibliotheca Alexandrina.\n\nThe goal was a totally free, live updating check-in system where multiple computers are connected at the same time. You enter an ID or name and mark someone as present or absent on one computer, and it immediately syncs and updates across every other connected computer in real time.\n\nNo paid servers or complicated setup, just simple engineering that got the job done :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536087708234911745/"
+  },
+  {
+    "id": "li-7536087214091317248",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "Right after our Trial 1 grades came out in G12, I built",
+    "text": "Salamün Aleyküm.\n\nRight after our Trial 1 grades came out in G12, I built https://lnkd.in/dbJx-xVF\n\nWe got the students with the highest grades in our class to write their advice in a form across all subjects, general studying, and admissions, and I integrated it all into one website with sorting by grades and text size, plus custom designs for the people who put extra effort into their advice.\n\nOne thing I noticed while reading through everything though, almost every single person who got full marks mentioned Allah, saying that without Allah they would never have reached where they are. Some people think Islam weakens a person and makes them disregard their dunya, when in reality it is the exact opposite.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536087214091317248/"
+  },
+  {
+    "id": "li-7536086962537979904",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "For our Grade 12 French project I made a mini game about our...",
+    "text": "Salamün Aleyküm.\n\nFor our Grade 12 French project I made a mini game about our French teacher, Monsieur Mohamed Hendy, going grocery shopping at 1 AM to feed his family XD.\n\nYou walk around the supermarket aisles and you actually have to type the French name of each grocery item correctly to pick it up and check out. It was honestly a super fun way to turn French vocabulary into an actual game instead of just a normal presentation.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536086962537979904/"
+  },
+  {
+    "id": "li-7536086386236342273",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "And here is the French vocab version from G12,",
+    "text": "Salamün Aleyküm.\n\nAnd here is the French vocab version from G12, https://lnkd.in/dQgUKmbN\n\nSame workflow again, turned all the units into JSON and built two-way practice quizzes so you can test yourself Arabic to French or French to Arabic, and even save alternative answers locally.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536086386236342273/"
+  },
+  {
+    "id": "li-7536086137317126145",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "Same study system idea, this time for G12 Arabic vocabulary,",
+    "text": "Salamün Aleyküm.\n\nSame study system idea, this time for G12 Arabic vocabulary, https://lnkd.in/dkjchcmJ\n\nI took all the lessons and vocabulary from our curriculum, converted them into structured JSON data, and turned them into a simple revision site so anyone can filter by lesson and practice quickly without flipping through giant PDFs.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536086137317126145/"
+  },
+  {
+    "id": "li-7536084633180856320",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "Another one from the G12 exam tools,",
+    "text": "Salamün Alekyüm.\n\nAnother one from the G12 exam tools, https://lnkd.in/dp7pK9Ww\n\nThis was my attempt at making an AI powered URT exam practice site. It still has some rough parts like the image generation and some UI stuff, but the cool part is that you can actually write why you chose your answer and the AI analyzes your reasoning and gives you feedback.\n\nBetter than nothing especially right before exams XD\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536084633180856320/"
+  },
+  {
+    "id": "li-7536083978857127937",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "For the G12 English novel,",
+    "text": "Salamün Aleyküm.\n\nFor the G12 English novel, https://lnkd.in/d4mqNcR4\n\nIn Islam it isn't right to keep watching videos with non-mahram women not wearing hijab, and basically every single video explaining our novel on YouTube had that, right before the exam. So I said no, I'm not watching any of them, I'm going to try to please Allah instead.\n\nI sat down and compiled the story, characters, main points, and exam-style questions and answers into a full revision website. It ended up being way better than spending 2 hours watching a video, and people are still using it even a year later Alhamdullilah.\n\nWhen you try to please Allah instead of cutting corners, you actually end up getting way better results in the end.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536083978857127937/"
+  },
+  {
+    "id": "li-7536083489050509312",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "Arguably one of the best websites I made in G12,",
+    "text": "Salamün Alekyüm.\n\nArguably one of the best websites I made in G12, https://lnkd.in/dty4-gBB\n\nI gathered as much vocab as I could from our resources, converted it all into JSON, and built reference tables, quizzes, and flashcards out of it -honestly flashcards are goated for studying-. Seeing my friends from newer classes still using it after we graduated was really joyful Alhamdullilah <3\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536083489050509312/"
+  },
+  {
+    "id": "li-7536083184556335105",
+    "type": "post",
+    "header": "5d · Video Post",
+    "title": "Back in Grade 12 I built a Duolingo-like trainer for the...",
+    "text": "Salamün Aleyküm.\n\nBack in Grade 12 I built a Duolingo-like trainer for the STEM curriculum in both French and German, https://langustem.web.app/\n\nWe had exams coming up so instead of just reading boring sheets, I turned the curriculum resources into JSON data and built interactive practices out of them. Made the whole thing over a weekend with my friend Mazen Osama.\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536083184556335105/"
+  },
+  {
+    "id": "li-7536009439624224768",
+    "type": "post",
+    "header": "6d · Video Post",
+    "title": "Going back to Grade 10 for my very first real experience...",
+    "text": "Salamün Aleyküm.\n\nGoing back to Grade 10 for my very first real experience with machine learning, teaching an AI how to play a game I made from scratch.\n\nI built a simple 2D game in Python using Pygame about a little bug named Hmeed on a platform held by glue that fades over time, so you have to catch falling glue beans to keep the platform alive while dodging flies coming from both sides.\n\nAt first I tried Reinforcement Learning with PyTorch, built the agent, fixed the reward system, even added a mode where I played the game myself so it could learn from my gameplay, and left it training for 8 hours overnight. I woke up so excited to see the results and the AI literally just jumped off the platform on purpose ;-;\n\nInstead of giving up I switched to NEAT, an evolutionary algorithm where generations of agents play the game and the best ones pass on their genes and mutate. I also fixed how the AI saw the game by giving it actual distances instead of just yes or no inputs, and let it train again.\n\nThis time it actually worked XD. It figured out this weird circle jumping pattern to dodge flies and catch beans, and even when I made the game harder by spawning flies from the sky too, it adapted to that as well.\n\nHonestly that project is what really got me into AI and machine learning in the first place.\nMore projects coming soon inşallah, thanks for watching :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536009439624224768/"
+  },
+  {
+    "id": "li-7535997484456808448",
+    "type": "post",
+    "header": "6d",
+    "title": "Throwing it back to my attempt at ECPC in Abu Qir,...",
+    "text": "Salamün Aleyküm.\n\nThrowing it back to my attempt at ECPC in Abu Qir, Alexandria, which I entered with my friend Ahmed Samy.\n\nI didn't really practice much beforehand because I thought it was just a normal programming contest and if I knew how to code it would be simple, until I actually saw algorithms and competitive programming problems and yeah, I kinda got me and my friend cooked -even though he actually did study ;-;-.\n\nI didn't win a place or qualify for ECPC or ICPC, but atleast I got an ACPC shirt that I still really like to this day :3. And honestly getting cooked that hard is literally what pushed me to start a whole team, Code Venture, to teach people how to solve these kinds of problems.\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535997484456808448.webp",
+        "alt": "Throwing it back to my attempt at ECPC in Abu Qir,..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535997484456808448/"
+  },
+  {
+    "id": "li-7535993575780532224",
+    "type": "post",
+    "header": "6d · Video Post",
+    "title": "Back in Grade 11, me and my friend Ahmed Ashraf participated...",
+    "text": "Salamün Aleyküm.\n\nBack in Grade 11, me and my friend Ahmed Ashraf participated in a competition called Behind The Universe, a science communication competition where you simplify scientific topics through videos and animation.\n\nSince both of us knew animation we just said let's go for it. For the first two stages we made animated videos about the digestive system and the gut-brain axis, and I honestly put a lot of my animation work into them.\n\nAlhamdullilah those videos got us all the way to the finals, where we had to present live on stage for the very first time ever. After that day presenting on stage became much easier, but that first time was really hard. I even brought BMO on stage with me to talk, though he ended up having a problem XD.\n\nWe didn't pass the final stage, but reaching the finals with our animations and getting that first real stage experience was honestly a great memory.\n\nMore projects coming soon inşallah, thanks for watching :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535993575780532224/"
+  },
+  {
+    "id": "li-7535984722703818753",
+    "type": "post",
+    "header": "6d",
+    "title": "Going back again to Grade 10, back when I joined the team...",
+    "text": "Salamün Aleyküm.\n\nGoing back again to Grade 10, back when I joined the team Tech Titans to participate in Robofest 2023.\n\nWe were trained at Ibdaa Academy with my great instructor Eng. Ahmed Abo El-Ela, where we learned how to work with the EV3 robot. We competed in the Senior Game Track with our autonomous robot, 7amasa, which was built to deliver three passengers and one food item, and finish a game-ending task.\n\nHonestly I didn't do much of the heavy engineering myself and was mostly kept on the noting side, but I still learned a lot just from watching my teammates deal with motors, balancing, and all the little problems that came up along the way.\n\nAlhamdullilah our team ended up winning the Best Programming Award, huge thank you to my teammates and Eng. Ahmed Abo El-Ela for the whole experience <3\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535984722703818753.webp",
+        "alt": "Going back again to Grade 10, back when I joined the team..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535984722703818753_2.webp",
+        "alt": "Going back again to Grade 10, back when I joined the team..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535984722703818753_3.webp",
+        "alt": "Going back again to Grade 10, back when I joined the team..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535984722703818753/"
+  },
+  {
+    "id": "li-7535979138558353408",
+    "type": "post",
+    "header": "6d",
+    "title": "This is honestly one of the greatest projects I ever worked...",
+    "text": "Salamün Alekyüm.\n\nThis is honestly one of the greatest projects I ever worked on, my ISEF 2026 project with my friend Zyad, Mineralized Air Reactor.\n\nBack in the summer before the competition even started, we wanted to enter our automated irrigation project from Cairo Water Week, until a teacher literally used that exact idea as an example of a bad idea before we even told them it was ours XD. So we had to start over from scratch. My friend Yassin Mahran told me to just start thinking, so I asked my mom for ideas and she mentioned how poisonous carbon monoxide is. I thought, what if you just spray something on carbon monoxide and it turns into chalk and falls down, congratulations we solved world pollution.\n\nSo for the first school stage we actually built that spray bottle idea, we 3D printed a piece to combine 3 chemicals together -without really looking into how broken the chemistry was ;-;-. Obviously trying to make liquid interact with gas in open air wasn't going to work, so we realized we needed an enclosed chamber.\n\nBy the preliminary stage we moved to an enclosed chamber using a hydrophobic membrane to let the gas pass into the water, and that membrane failed miserably.\n\nThen for the district stage and all the way to the BASEF finals in Alexandria, we redesigned it into a multi-stage bubbler where a pump pushes the gas into water and chemical columns to react as it goes up, and kept improving the research bit by bit. Honestly we had good research but not the best engineering, still Alhamdullilah reaching the finals was pretty good even if we didn't make it to the international stage.\n\nMore importantly, me and my teammate Zyad Elnouhi really tried not to fabricate anything throughout the whole competition, if something wasn't working we just told the judges straight up that it wasn't working. Because if you lie and succeed, what is the point. I learned a lot of chemistry, literal plumbing, gas handling, and real research from this project, and I really appreciate Zyad being with me through this whole journey <3\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535979138558353408.webp",
+        "alt": "This is honestly one of the greatest projects I ever worked..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535979138558353408_2.webp",
+        "alt": "This is honestly one of the greatest projects I ever worked..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535979138558353408_3.webp",
+        "alt": "This is honestly one of the greatest projects I ever worked..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535979138558353408_4.webp",
+        "alt": "This is honestly one of the greatest projects I ever worked..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535979138558353408/"
+  },
+  {
+    "id": "li-7535925212199067648",
+    "type": "post",
+    "header": "6d · Video Post",
+    "title": "Next up is my 5th and final Capstone at STEM Alexandria, an...",
+    "text": "Salamün Aleyküm.\n\nNext up is my 5th and final Capstone at STEM Alexandria, an automated traffic control system I worked on with Youssef and Bashaar.\n\nThe idea was to help solve overcrowding and traffic congestion by actually taking into account the cars on the road. We used infrared sensors to check when cars pass through and control the traffic flow. It still needs a lot of improvements which we wrote down in the poster, but building and testing it for real was a great experience.\n\nWhat makes this capstone really dear to me though is that we didn't cheat it, we didn't fabricate anything, and we didn't take shortcuts. We genuinely tried to do honest work and please Allah, and Alhamdullilah it worked out even through hard times.\n\nHonestly, just seek Allah's pleasure in what you do and everything goes smoothly <3\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535925212199067648/"
+  },
+  {
+    "id": "li-7535880291635355648",
+    "type": "post",
+    "header": "6d · Video Post",
+    "title": "If this is the case then maybe there is a future to me...",
+    "text": "If this is the case then maybe there is a future to me running my apoclypse-ready AI or something.\n\nA 7-year-old, $150 graphics card just ran a 35-billion-parameter AI model.\n\nTom Greenwald's team got Qwen 4 35B running at 11 tokens per second on a GTX 1650 with only 4GB of memory. Their open-source tool, Magnitude, keeps the most-used parts of the model on the GPU, less-used parts in RAM, and the rest on the SSD. It loads each part just before it's needed.\n\nWhy this matters if you run a business:\n\n→ Private AI is getting cheap. Sensitive data like contracts, patient notes or financials can stay on your own machines.\n→ No per-token cloud bills for internal tools that run all day.\n→ The hardware you already own may be enough to start testing.\n\nIt's not fast yet. But a year ago, this setup needed thousands of dollars of hardware.\n\nWould you run AI on your own machines if the cost were close to zero?\n\n#LocalAI #OpenSource #AIforBusiness",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535880291635355648/"
+  },
+  {
+    "id": "li-7535879972595441664",
+    "type": "post",
+    "header": "6d",
+    "title": "Next up is Hamada, an automated solar powered irrigation...",
+    "text": "Salamün Aleyküm.\n\nNext up is Hamada, an automated solar powered irrigation assistant I worked on with my friend Zyad Mohamed for Cairo Water Week 2025.\n\nWe built this during a really difficult period, and honestly Zyad was a great friend all the way through it. We planned everything, wrote the paper, built the simulation, and tested it together.\n\nThe idea was an off-grid solar irrigation system with a full Unity simulation and a multi-use AI assistant we named Hamada. The AI could generate 7-day irrigation schedules, analyze the system's water and energy performance into full reports, and answer normal questions from farmers like how much water or electricity was used.\n\nEven though we didn't get the win, it was honestly a really fun project to work on, especially building and messing around with the AI side of it.\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535879972595441664.webp",
+        "alt": "Next up is Hamada, an automated solar powered irrigation..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535879972595441664_2.webp",
+        "alt": "Next up is Hamada, an automated solar powered irrigation..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535879972595441664_3.webp",
+        "alt": "Next up is Hamada, an automated solar powered irrigation..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535879972595441664_4.webp",
+        "alt": "Next up is Hamada, an automated solar powered irrigation..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535879972595441664/"
+  },
+  {
+    "id": "li-7535870447419023360",
+    "type": "post",
+    "header": "6d · Video Post",
+    "title": "This is a video we made for the Beamline for Schools competition",
+    "text": "Salamün Aleyküm.\n\nThis is a video we made for the Beamline for Schools competition.\n\nI wanted to try out a new editing style for it, old analog broadcasting, which honestly looked really nice in my opinion. It ended up going unused, but I still think it's worth sharing and keeping here.\n\nMore projects coming soon inşallah, thanks for watching :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535870447419023360/"
+  },
+  {
+    "id": "li-7535844665674358784",
+    "type": "post",
+    "header": "6d",
+    "title": "Next up is my 4th Capstone from G11 Semester 2, EcoFlow...",
+    "text": "Salamün Aleyküm.\n\nNext up is my 4th Capstone from G11 Semester 2, EcoFlow Purifier, a multi-stage water filter that was supposed to filter wastewater.\n\nI'm going to be completely honest about this one, it was not my best engineering work at all. The idea wasn't researched well enough, the 3D design was more imagination than reality, and when it came time to actually build it we ran into a lot of engineering problems.\n\nWhat I really want to talk about from this project though is something way more important than the filter itself. Under the pressure of deadlines and grades, it is really easy to fall into the trap of cutting corners or making results look better on paper than they actually are just to pass. Looking back at how I handled parts of this project, I realized how terrible that mindset actually is.\n\nFabricating results or cheating for grades is just wrong. It goes completely against our values and against Islam, and it hurts you way more than it helps. Sure, you might pass a class or get a grade today, but if you grow up thinking it's okay to fake your work, then the day real people actually depend on what you build, you are going to let them down. Honestly, that's why so many things around us are low quality, because the people making them stopped caring and just wanted to get by.\n\nThat realization is what pushed me to refuse to repeat that mistake in my final capstone, and Alhamdullilah that last one turned out way better because of it.\n\nMore projects coming soon inşallah, thanks for reading.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535844665674358784.webp",
+        "alt": "Next up is my 4th Capstone from G11 Semester 2, EcoFlow..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535844665674358784_2.webp",
+        "alt": "Next up is my 4th Capstone from G11 Semester 2, EcoFlow..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535844665674358784/"
+  },
+  {
+    "id": "li-7535813134952001536",
+    "type": "post",
+    "header": "6d",
+    "title": "Next up is my G11 Semester 1 Capstone at STEM Alexandria,...",
+    "text": "Salamün Aleyküm.\n\nNext up is my G11 Semester 1 Capstone at STEM Alexandria, The Dark Filter, which was about air filtration.\n\nThis was one of those projects where I went all in on the creative thinking. Me and my team - Mazen Osama, Amr Walid and MoatazBellah Ahmed - built this 3 layer filter box where air goes through a wet cloth layer, then a biochar layer made from wood waste, and then a live plant layer on top. Supposedly this was going to handle carbon monoxide and carbon dioxide and just push out clean air.\n\nI had a lot of fun 3D modelling the thing and making diagrams and it looked like a genius idea when i look at my 3D designs XD.\n\nSadly when I actually checked the results, the real reason the sensor was reading a drop in pollution wasn't even because it filtered everything out, it was mostly because the gas expanded from the bottle into the bottle plus the prototype box. Increased volume means decreased concentration, not actual filtration XD.\n\nIf there is one big lesson I learned from this project, something working on paper does not mean it will work in real life, especially when you are dealing with gases and molecules. That's honestly a lesson I'm going to be repeating again in the next post or two ;-;\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535813134952001536.webp",
+        "alt": "Next up is my G11 Semester 1 Capstone at STEM Alexandria,..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535813134952001536_2.webp",
+        "alt": "Next up is my G11 Semester 1 Capstone at STEM Alexandria,..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535813134952001536_3.webp",
+        "alt": "Next up is my G11 Semester 1 Capstone at STEM Alexandria,..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535813134952001536_4.webp",
+        "alt": "Next up is my G11 Semester 1 Capstone at STEM Alexandria,..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535813134952001536/"
+  },
+  {
+    "id": "li-7535647127667007488",
+    "type": "post",
+    "header": "1w",
+    "title": "Next up in the project archive is Eco-Shift, the game we...",
+    "text": "Salamün Aleyküm.\n\nNext up in the project archive is Eco-Shift, the game we made for NASA Space Apps Alexandria 2024.\n\nThe whole game was about environmental awareness, we called it Eco-Shift because you literally shift the future based on the decisions you make today. You move between the past, the lab, and the present day making choices like recycling instead of burning, clean transport over polluting transport, and biodegradable over not.\n\nEvery decision changes how the future turns out, so there are more than 5 endings -8 different endings in total- ranging from earth going back to its glory to a completely polluted mess.\n\nI built the whole game in Unity in just 2 days during the hackathon, which was honestly crazy to pull off in that time, and Alhamdullilah our team, Green Educator, ended up getting 2nd place.\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535647127667007488.webp",
+        "alt": "Next up in the project archive is Eco-Shift, the game we..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535647127667007488_2.webp",
+        "alt": "Next up in the project archive is Eco-Shift, the game we..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535647127667007488_3.webp",
+        "alt": "Next up in the project archive is Eco-Shift, the game we..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535647127667007488_4.webp",
+        "alt": "Next up in the project archive is Eco-Shift, the game we..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535647127667007488/"
+  },
+  {
+    "id": "li-7535601369471434753",
+    "type": "post",
+    "header": "1w",
+    "title": "Next up is BMO, a project I spent about a whole year working...",
+    "text": "Salamün Aleyküm.\n\nNext up is BMO, a project I spent about a whole year working on, and I'm actually working on a similar version of it now too.\n\nThe idea was basically making BMO from Adventure Time in real life. He hears me, speaks, and responds, basically a better Siri. Keep in mind this was before all the AI agent stuff got as advanced as it is now.\n\nI started out trying local LLMs, they were pretty stupid at the time, and honestly I really didn't know as much about AI and LLMs as I know today, then I got myself an OpenAI API key which was much better. After that I kept playing around with text-to-speech until I got BMO's voice, and speech-to-text, until I finally had a half crooked working version of the AI.\n\nAll that was left was the body since I wanted to enter a competition with it, I think it was called Young Innovators or something like that. I didn't use any Arduino or ESP or anything fancy, I literally just built a wooden box with a hole in it and put my tablet and laptop inside. The whole thing weighed like 10 kilograms XD.\n\nI even brought it with me on my capstone exhibition day even though it was completely unrelated, and the judges ended up playing with it and asking it stuff, that was honestly a really fun experience.\n\nI didn't pass the competition, and sadly I don't have many pictures of it left because my phone died ;-; so here is the only picture I have, plus a research paper I made for it -mostly with AI if I'm being honest- in case anyone wants to read it.\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535601369471434753.webp",
+        "alt": "Next up is BMO, a project I spent about a whole year working..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535601369471434753_2.webp",
+        "alt": "Next up is BMO, a project I spent about a whole year working..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535601369471434753_3.webp",
+        "alt": "Next up is BMO, a project I spent about a whole year working..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535601369471434753_4.webp",
+        "alt": "Next up is BMO, a project I spent about a whole year working..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535601369471434753/"
+  },
+  {
+    "id": "li-7535396265359077376",
+    "type": "post",
+    "header": "1w · Video Post",
+    "title": "Next up is my G10 Semester 2 Capstone project, Electrofit",
+    "text": "Salamün Aleyküm.\n\nNext up is my G10 Semester 2 Capstone project, Electrofit.\nTo be completely honest, the idea was literally taken off Amazon, there was nothing really innovative about it on its own. It is basically a pedal electric generator, you pedal and it generates electricity.\n\nIf you just tell someone \"it's a thing where you pedal and it makes electricity\", it doesn't sound that special. But my dad and my teammate showed me something really important during this project, how you present an idea can be way more effective than the idea itself.\nInstead of just pitching a pedal generator, we framed it around the actual benefits and real world use cases. Imagine putting 10 of these in gyms, public parks, cafes, or classes, people could charge their own phones by pedaling, or even get paid for working out because they're generating electricity. Same exact idea, just presented with actual value and a business perspective, and suddenly it becomes way more persuasive.\n\nThat's honestly the biggest lesson I took from Electrofit, having a good idea matters, but knowing how to present it and show its real value is what actually makes people care.\n\nMore projects coming soon inşallah, thanks for reading :D\n\n<note: oh yea the instructions in the video are absolutely not true, i just posted the video because i thought it was funny and nostalgiac>",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535396265359077376/"
+  },
+  {
+    "id": "li-7535345412141031424",
+    "type": "post",
+    "header": "1w",
+    "title": "Next up in the project archive is my STEM curriculum website,",
+    "text": "Salamün Alekyüm.\n\nNext up in the project archive is my STEM curriculum website, https://lnkd.in/dQZGcfNM\n\nWhen I first entered STEM Alexandria, I used to make Word files and study notes for my curriculum. I thought, instead of sending these files to people one by one, why don't I just put them somewhere online to help people out.\n\nSo I built the simplest website ever myself and just uploaded all my files to it. Looking back, there is still some really dumb engineering in it, all the files are literally inside the website itself so it has to load all of them every time you open it. I didn't know anything at that time, and I still haven't changed it yet XD.\n\nOnce I got my tablet I started making way higher quality files, I peaked in the second semester of G10, then I had to stop because of too much work and stuff. Hopefully if I get the time I'll come back to it in the future inşallah.\n\nThe best part about it though is that I used Firebase Hosting, and the website is still up and running until this day. It has been 3 years and I never paid a single cent making or hosting it, so shoutout to Firebase Hosting.\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535345412141031424.webp",
+        "alt": "Next up in the project archive is my STEM curriculum website,"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535345412141031424/"
+  },
+  {
+    "id": "li-7535215758990303232",
+    "type": "post",
+    "header": "1w",
+    "title": "Starting off with my first ever scientific project, my G10...",
+    "text": "Salamün Aleyküm.\n\nStarting off with my first ever scientific project, my G10 Semester 1 Capstone at STEM Alexandria, Polymertech Hydrosiphonus.\n\nThe goal was to build a dam that conserves water using recycled and manufactured materials, so me and my team -Adam Wael, Amr Fathy, and Abdelrahman Rabie- decided to use steel rods with recycled plastic polymers like HDPE and PET.\n\nImagine being 14 years old in highschool with no money, going around asking doctors, researching, making 3D models and fluid simulations in Blender, and going to factories asking for free materials. That alone was an experience I never imagined having.\n\nAt first things were going really well, we got a local smith to make us a huge metal mold, like 1 meter long, easily the biggest dam out of everyone.\n\nThen we went to a factory to melt the raw plastic into the mold, and the guy just put the plastic inside and used a flame torch on it. The whole thing caught fire and kept burning for a long while, we were throwing water on it and it was even raining, and the rain still didn't stop the fire. Just highschool kids standing there watching their dam burn in the rain ;-;\n\nAlhamdullilah my dad helped out and made a smaller one himself, so if you look closely at the poster, the big metal mold at the top and the white prototype below are literally two completely different things XD.\n\nIf there is one lesson I took from this, always research before you actually do something, and ask multiple people instead of just going with the first person who says they can do it.\n\nMore projects coming soon inşallah, thanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535215758990303232.webp",
+        "alt": "Starting off with my first ever scientific project, my G10..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535215758990303232_2.webp",
+        "alt": "Starting off with my first ever scientific project, my G10..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535215758990303232_3.webp",
+        "alt": "Starting off with my first ever scientific project, my G10..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7535215758990303232_4.webp",
+        "alt": "Starting off with my first ever scientific project, my G10..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535215758990303232/"
+  },
+  {
+    "id": "li-7532499427756752896",
+    "type": "post",
+    "header": "2w · Video Post",
+    "title": "I have this mascot I made 6 years ago, I called him Dev Jr,...",
+    "text": "Salamün Aleykum everyone.\n\nI have this mascot I made 6 years ago, I called him Dev Jr, He is my little symbol of my vision. But that's for another day.\n\nI have had some experience with procedurally generated stuff, and I was working on something that needed a lot of characters, so I tried to turn my method of currently drawing Dev Jr into a workable procedural generator to create many \"Dev Jr\"-like clones.\n\nAND HERE IT IS. aren't they cute??!?!\n\nI'll show you what I'm making these for soon inşallah, until then, stay hooked.",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7532499427756752896/"
+  },
+  {
+    "id": "li-7532471800904114176",
+    "type": "post",
+    "header": "2w",
+    "title": "I just came here to document my visit to YDV's Dormitory in...",
+    "text": "Salamün Aleyküm.\n\nI just came here to document my visit to YDV's Dormitory in Hacı Bayram for a chess competition my friend was attending, I met a lot of friends I saw at the orientation and met some very great now people.\n\nYea that's it im just saving it here so it doesn't get lost in my whatsapp.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7532471800904114176.webp",
+        "alt": "I just came here to document my visit to YDV's Dormitory in..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7532471800904114176/"
+  },
+  {
+    "id": "li-7530576365272588291",
+    "type": "post",
+    "header": "2w",
+    "title": "This is actually insane, can't wait to see the community...",
+    "text": "Salamün Alekyüm.\n\nThis is actually insane, can't wait to see the community trained/optimized versions.\n\nOkay, this is so cool\n\nNVIDIA has just dropped a 4GB model designed for local voice assistants.\n...\nNemotron 3.5 Bolt E4B combines conversational Al with multi-turn tool use.\nThe focus?\nRespond quickly, use less memory, and leave space for the application running alongside it.\nthink voice interfaces, interactive characters, and embedded assistants.\n\nCommercial and non-commercial use supported.\n\nRepo link: in comments if requested by you",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7530576365272588291.webp",
+        "alt": "This is actually insane, can't wait to see the community..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7530576365272588291/"
+  },
+  {
+    "id": "li-7529551904264048640",
+    "type": "post",
+    "header": "3w · Repost",
+    "title": "Repost: Apple introduces FastFrames: Generating high-quality video...",
+    "text": "[Reposted on LinkedIn]\n\nApple introduces FastFrames: Generating high-quality video at interactive speeds, with less than 50 ms per frame.\n\nWhat if AI-generated video could respond instantly to your actions?\n\nOne of the biggest barriers to interactive video generation has been latency. Even impressive video models are often too slow for real-time applications.\n\nA new paper from Apple and Cornell University takes a different approach: instead of simply making bigger GPUs do more work, rethink the inference pipeline itself.\n\n The breakthrough:\n\n Interactive Latency: Generate 480p video in just 36 ms per frame with FastFrames-S, reaching 28 responses per second on a single NVIDIA B200 GPU.\n\n Smarter KV Cache: Replace expensive cache updates with lightweight alternatives to reduce inference overhead.\n\n Faster Decoding: Replace computationally expensive VAE decoding with a lightweight pixel decoder.\n\n Two Model Sizes:\n\nFastFrames-S (1.3B): 36 ms per frame on one B200 GPU.\nFastFrames-L (14B): 45 ms per frame on an 8-GPU B200 node.\n\n Quality Without the Speed Trade-off: FastFrames-S matches the generation quality of a state-of-the-art model while being nearly 8× faster. FastFrames-L achieves comparable quality to Krea-Realtime while being over 10× faster.\n\nWhy it matters:\n\nThe researchers found that operations often treated as implementation details, including VAE decoding and KV cache updates, account for more than half of end-to-end inference latency.\n\nTheir profiling shows latency dropping from 271.8 ms to 35.8 ms by redesigning these components and optimizing diffusion sampling.\n\n The bigger picture:\n\nThis is about more than generating videos faster.\n\nFastFrames demonstrates how autoregressive video models can become interactive systems, responding to user inputs and physical interactions in real time.\n\nThe paper demonstrates applications including:\n- Camera-conditioned video generation.\n- Physics-conditioned video generation.\n- Interactive visual experiences.\n\nImagine controlling a generated world with your movements, manipulating objects, or interacting with AI-generated environments without waiting several seconds for each response.\n\nCould sub-50 ms video generation be a key step toward truly interactive AI worlds?",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7529551904264048640.webp",
+        "alt": "Repost: Apple introduces FastFrames: Generating high-quality video..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7529551904264048640/"
+  },
+  {
+    "id": "li-7529075168208646144",
+    "type": "post",
+    "header": "3w",
+    "title": "Sorry for not yet posting my projects, I've had some minor...",
+    "text": "Salamün Alekyüm.\n\nSorry for not yet posting my projects, I've had some minor inconveniences and hopefully won't take long, anyways.\n\nI'm pleased to say that I'm currently attending Ankara University's International TOMER conference, hopefully this will be a great opportunity for me to get to know new people.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7529075168208646144.webp",
+        "alt": "Sorry for not yet posting my projects, I've had some minor..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7529075168208646144/"
+  },
+  {
+    "id": "li-7527682722547507200",
+    "type": "post",
+    "header": "4w",
+    "title": "Today I will post about my previous notable projects in the...",
+    "text": "Salamün Aleykum.\n\nToday I will post about my previous notable projects in the last 3 years.\nI believe this will help preserve them since to actually get whatever images were left I had to ask a lot of people.\n\nThese projects Inşallah will be my 5 Capstone/Graduation Projects in highschool, my Nasa Space Apps game, my First Machine Learning prototype, My ISEF 2026 project, and many many more things.\n\nStay tuned",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7527682722547507200/"
+  },
+  {
+    "id": "li-7525819900372901890",
+    "type": "post",
+    "header": "1mo",
+    "title": "I realized I have, a unique way of thinking to say the...",
+    "text": "Salamün Alekyüm.\n\nI realized I have, a unique way of thinking to say the least, while my classmates all do lists and from up to down texts, I started to use flowcharts and equation like explanations more.\n\nI guess that's what happens when you talk with an AI or do engineering and programming stuff for a long time ;-;",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7525819900372901890.webp",
+        "alt": "I realized I have, a unique way of thinking to say the..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7525819900372901890_2.webp",
+        "alt": "I realized I have, a unique way of thinking to say the..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7525819900372901890/"
+  },
+  {
+    "id": "li-7525571900807344128",
+    "type": "post",
+    "header": "1mo",
+    "title": "Today, I've finally gotten my bus card. This doesn't sound...",
+    "text": "Salamün Aleyküm.\n\nToday, I've finally gotten my bus card. This doesn't sound very cool, but like, as for a student living in Turkiye with limited budget, this thing is a LIFE SAVER.\n\nIt feels like you got yourself an Infinity stone or something.\n\nIs there any item that after you get, it will unlock much more possibilities to you?",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7525571900807344128.webp",
+        "alt": "Today, I've finally gotten my bus card. This doesn't sound..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7525571900807344128/"
+  },
+  {
+    "id": "li-7525115852552216577",
+    "type": "post",
+    "header": "1mo",
+    "title": "Let's make this post a sort of help/guide for anybody trying...",
+    "text": "Salamün Aleykum.\n\nLet's make this post a sort of help/guide for anybody trying to be software engineering.\n\nDrop your advice, tips & tricks, hacks, whatever you think will help me or anyone starting/pursuing that feild.\n\nYou don't know, somebody might change the world for the better and say\n\"It all started with this reply I found on linkedin.\"",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7525115852552216577/"
+  },
+  {
+    "id": "li-7524789986559455232",
+    "type": "post",
+    "header": "1mo · Video Post",
+    "title": "I don't know if any artists/digital artists are viewing this...",
+    "text": "Salamün Aleyküm.\n\nI don't know if any artists/digital artists are viewing this post, but if you are one, you at least know the OCD-like pain that comes from drawing the eyes, trying to put them in the perfect place and perfect symmetry. I have been facing that today when trying to make my mascot ;-;\n\nbut then I realized, there is also beauty in asymmetry, and I realized it when accidently moving the eyes, this asymmetric placement lead to something like an illusion, so i feel the eyes actually turning to face the direction I move them to, even though the thing has no pupils XD.\n\nI fall into this every time, trying to be perfect, but Alhamdullilah, Allah gave you a brain & consciousness to combat your nature if it leads to bad results. So every time you find yourself going to do something \"the perfect way\", try to hold back and do it anyway and go on with it. Maybe in the end you will reach something much more beautiful <3\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7524789986559455232/"
+  },
+  {
+    "id": "li-7522886931232530432",
+    "type": "post",
+    "header": "1mo",
+    "title": "Today marks the first day I actually attend as a student in...",
+    "text": "Salamün aleyküm.\n\nToday marks the first day I actually attend as a student in Ankara University, starting my first preparatory year studying the Turkish language at TÖMER.\n\nHopefully great years are ahead.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7522886931232530432.webp",
+        "alt": "Today marks the first day I actually attend as a student in..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7522886931232530432/"
+  },
+  {
+    "id": "li-7521584255215464448",
+    "type": "post",
+    "header": "1mo",
+    "title": "It has been a LONG long while since I did anything serious...",
+    "text": "Salamün Alekyüm.\n\nIt has been a LONG long while since I did anything serious in relation to content creation, but today, I -alhamdullilah- did my first storyboard for a video in a long time -maybe even my first ever-. It isn't that great looking or detailed, but atleast it captures whatever \"vision\" I have.\n\nWe need to remind ourselves always -myself included- : \"just start man it doesn't have to be perfect\"",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7521584255215464448.webp",
+        "alt": "It has been a LONG long while since I did anything serious..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7521584255215464448/"
+  },
+  {
+    "id": "li-7521437957572943873",
+    "type": "post",
+    "header": "1mo",
+    "title": "Today, just submitted my first web extension to chrome web...",
+    "text": "Salamün Aleyküm.\n\nToday, just submitted my first web extension to chrome web store for review. This extension needs a post of its own. but for now, let us just enjoy the moment",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7521437957572943873.webp",
+        "alt": "Today, just submitted my first web extension to chrome web..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7521437957572943873/"
+  },
+  {
+    "id": "li-7520663180809846784",
+    "type": "post",
+    "header": "1mo · Repost",
+    "title": "Repost: التشتت شعور طبيعي وأنت في رحلة تحول داخلي",
+    "text": "[Reposted on LinkedIn]\n\nالتشتت شعور طبيعي وأنت في رحلة تحول داخلي.\nلأنك ببساطة بدأت تخرج من نسخة قديمة من نفسك ولسه ما وصلتش للنسخة الجديدة.\nحاجات كانت بتفرحك مبقتش بتفرحك.\nوأهداف كنت بتجري وراها مبقتش بنفس الأهمية.\nوناس كنت شايف إن وجودهم ضروري في حياتك بدأت تكتشف إن المسافة أحيانا أفضل.\nبتراجع قناعاتك وبتعيد ترتيب أولوياتك وبتسأل نفسك أسئلة عمرك ما سألتها قبل كده.\nوده مش بالضرورة معناه إنك تايه.\nممكن يكون معناه إنك بدأت تشوف حياتك بوعي مختلف.\nخلي بالك إن التحول الحقيقي مش مجرد تغيير في سلوكك.\nالتحول الحقيقي هو تغيير في طريقة تفكيرك وفي نظرتك لنفسك وللحياة.\nومش مطلوب منك تفهم كل حاجة دلوقتي.\nولا مطلوب منك تاخد كل قراراتك مرة واحدة.\nادي لنفسك فرصة تفهم أنت بقيت مين وإيه اللي فعلا يستحق وقتك وطاقتك.\nوافتكر إن مش كل فترة تشتت معناها إنك فقدت الطريق.\nأحيانا بتكون مرحلة إعادة اكتشاف الطريق اللي يناسبك.\nاللهم إن كنا نمر بمرحلة لا نفهم حكمتها فارزقنا الصبر حتى تتضح لنا وطمأنينة القلب حتى نعبرها ونور البصيرة حتى نحسن الاختيار. اللهم لا تجعل حيرتنا تبعدنا عنك ولا تجعل خوفنا يحرمنا من خير كتبته لنا. اللهم إن كنت تنقلنا من حال إلى حال فانقلنا إلى ما هو خير لديننا ودنيانا وأصلح ما بداخلنا قبل أن تغير ما حولنا واجعل كل تحول في حياتنا قربا منك ونضجا في عقولنا وسكينة في قلوبنا ورضا بأقدارك. آمين يا رب العالمين.",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7520663180809846784/"
+  },
+  {
+    "id": "li-7520818339125039105",
+    "type": "post",
+    "header": "1mo",
+    "title": "That's why learning AI is so fascinating, even if you won't...",
+    "text": "That's why learning AI is so fascinating, even if you won't work as an AI engineer, knowing how these things work opens your mine up to so many ideas!\n\nKinda fascinating if this is machine, then Subhan'Allah who created a mine we still cannot fathom.\n\nHow LLMs Actually Generate Answers\nEver wondered what happens between hitting \"send\" and seeing the response?\n\nHere's the pipeline for a simple question: \"What is the capital of France?\"\n1⃣ Tokenizer : Split text into small pieces (tokens)\n2⃣ Token IDs : Convert tokens to numbers (model speaks numbers, not words)\n3⃣ Transformer : Neural network predicts the next token by scoring all possibilities\n4⃣ Softmax : Convert scores to probabilities (Paris: 94%, Lyon: 2%, etc.)\n5⃣ Detokenizer : Convert winning token back to readable text (\"Paris\")\n6⃣ Repeat : Append the output, run the loop again until <END>\n\nThe Key Insight: LLMs don't generate full answers instantly. They predict one token at a time, and each token requires a complete forward pass through the neural network.\n\nThat's why:\n- Longer responses take longer \n- Streaming feels natural (words appear one by one)\n- 100-token response = 100 neural network passes\n- Inference costs scale with output length\n\nThis is production AI. Understanding token-by-token generation is critical for building scalable systems. Quantization, batching, continuous batching, and inference optimization all hinge on this basic loop.\n\nCredit: Visual inspiration from Hamed Dabiri\n\n#LLM #GenerativeAI #MachineLearning #Transformers #AI #MLOps #ProductionAI #DeepLearning #AIEngineering",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7520818339125039105.webp",
+        "alt": "That's why learning AI is so fascinating, even if you won't..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7520818339125039105/"
+  },
+  {
+    "id": "li-7514773744947593216",
+    "type": "post",
+    "header": "2mo",
+    "title": "I just came here to say that a masjid, a mosque, a praying...",
+    "text": "Salamün Aleyküm.\n\nI just came here to say that a masjid, a mosque, a praying place—whatever you call it—is needed if you want to succeed. A place to go to when you're feeling down, a place that reminds you of your purpose: why you are here, and why you are doing all of this. It is a really warm feeling for whoever searches for it.\n\nParticipating in the overhaul of the mosque in STEM Alexandria's dormitory was an amazing experience I thank Allah to have been a part of. There, we built memories, connections, and a sense of responsibility toward our religion. That sense carries on—wherever you go, make sure to keep yourself tied to the mosque. And if there isn't an established place to pray near you, be the one to establish it. Be the one that the Prophet (pbuh) talked about in the hadith:\n\n\"Allah is pleased with a shepherd of goats who calls to prayer at the peak of a mountain and offers prayer. Allah, the Exalted, says: 'Look at this servant of Mine; he calls to prayer and offers it, and he fears Me. So I forgive him and admit him to Paradise.'\"\n\nسلام عليكم.\n\nأنا بس جاي أقول إن المسجد، الجامع، أو مصلى—سميه زي ما تسميه—حاجة أساسية لو عايز تنجح بجد. مكان تروحه لما تحس إنك مخنوق أو واقع، مكان يفكرك بهدفك في الدنيا: إنت ليه هنا، وليه بتعافر وبتعمل كل ده. إحساس دافي ومريح أوي لأي حد بيدور عليه بجد.\n\nمشاركتي في تجديد المسجد في ستيم إسكندرية كانت من أحسن تجارب حياتي وأحمد ربنا إنه حطني فيها. هناك بنينا ذكريات، عملنا معارف وصحاب، وحسينا بمسؤولية حقيقية ناحية ديننا. الإحساس ده بيفضل مكمل معاك—فأياً كان المكان اللي هتروحه، خليك دايمًا مربوط بالمسجد. ولو مفيش مصلى قريب منك، خليك إنت اللي تعمله وتبدأه. خليك الشخص اللي النبي ﷺ اتكلم عنه في الحديث لما قال:\n\n«يَعْجَبُ رَبُّكَ مِنْ رَاعِي غَنَمٍ فِي رَأْسِ شَظِيَّةِ الْجَبَلِ، يُؤَذِّنُ بِالصَّلَاةِ وَيُصَلِّي، فَيَقُولُ اللَّهُ عَزَّ وَجَلَّ: انْظُرُوا إِلَى عَبْدِي هَذَا، يُؤَذِّنُ وَيُقِيمُ الصَّلَاةَ يَخَافُ مِنِّي، قَدْ غَفَرْتُ لِعَبْدِي وَأَدْخَلْتُهُ الْجَنَّةَ».",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7514773744947593216.webp",
+        "alt": "I just came here to say that a masjid, a mosque, a praying..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7514773744947593216/"
+  },
+  {
+    "id": "li-7512622425042378752",
+    "type": "post",
+    "header": "2mo",
+    "title": "I have so many things I want to share, but I think an...",
+    "text": "Salamün Alekyüm.\n\nI have so many things I want to share, but I think an introductory post is a good place to start.\nOver the last few months, my perspective on LinkedIn has changed. At first, I saw it merely as a platform to upload everything at the last minute to apply for a scholarship.\n\nHowever, after learning more about journaling and knowledge management, I realized it is much more than that. It is a digital journal—a home for the lessons, memories, and achievements I have gathered and will continue to build.\n\nFrom now on, insha'Allah, I plan to be much more active here. Before looking ahead, there are a few meaningful moments and highlights from the past that I want to document before they slip away.\n\nThank you all for reading. Hopefully, we can make this world a better place.",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7512622425042378752/"
+  },
+  {
+    "id": "li-7511772050882162708",
+    "type": "post",
+    "header": "2mo",
+    "title": "السلام عليكم، أنا في العادي مش ببعت على لينكدان يمكن دي اول...",
+    "text": "السلام عليكم، أنا في العادي مش ببعت على لينكدان يمكن دي اول مرة، بس بلاقي كتير بوستات مجمعة لينكات او كورسات وحاجات مفيدة جدًا، وكان في كنز من اللينكات المجمعة لقيته من فترة صغيرة وكنت مبسوط جدًا اني لقيته وحسيت دا المكان المناسب اللي ابعته فيه لعل الناس تستفاد بيه.\n\nدي المصاحف المرتلة (نسخ الإذاعة المصرية) اللي كنا اتربينا عليها واحنا صغيرين لكبار القراء على SoundCloud:\n\nسيدنا الشيخ محمود خليل الحصري\nhttps://lnkd.in/eS2vEqUc\n\nسيدنا الشيخ محمد صديق المنشاوي\nhttps://lnkd.in/etMmhrs2\n\nسيدنا الشيخ مصطفى إسماعيل\nhttps://lnkd.in/eVxJQanR\n\nسيدنا الشيخ محمود علي البنا\nhttps://lnkd.in/efVrDMXd\n\nسيدنا الشيخ عبد الباسط عبد الصمد\nhttps://lnkd.in/enMRr_Hz",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7511772050882162708.webp",
+        "alt": "السلام عليكم، أنا في العادي مش ببعت على لينكدان يمكن دي اول..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7511772050882162708/"
+  },
+  {
+    "id": "li-7511546095257448448",
+    "type": "post",
+    "header": "2mo",
+    "title": "A great way to gain more skills into GitHub, which will be...",
+    "text": "Salamün Alekyüm\n\nA great way to gain more skills into GitHub, which will be great for later job interviews.\n\n𝐆𝐢𝐭𝐇𝐮𝐛 $𝟗𝟗 𝐜𝐞𝐫𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧 𝐬𝐭𝐮𝐝𝐞𝐧𝐭𝐬 𝐜𝐚𝐧 𝐠𝐞𝐭 𝐟𝐨𝐫 𝐅𝐑𝐄𝐄.\n\nGitHub is offering verified students a 𝐟𝐫𝐞𝐞 𝐯𝐨𝐮𝐜𝐡𝐞𝐫 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐆𝐢𝐭𝐇𝐮𝐛 𝐅𝐨𝐮𝐧𝐝𝐚𝐭𝐢𝐨𝐧𝐬 𝐂𝐞𝐫𝐭𝐢𝐟𝐢𝐜𝐚𝐭𝐢𝐨𝐧, while supplies last.\n\nThe certification covers:\n• Git & GitHub fundamentals\n• Repositories, commits and branches\n• Collaboration on GitHub\n• GitHub products and features\n• Working with repositories and projects\n\n𝐇𝐨𝐰 𝐭𝐨 𝐠𝐞𝐭 𝐢𝐭 𝐟𝐨𝐫 𝐟𝐫𝐞𝐞:\n1. Get verified for the GitHub Student Developer Pack\n2. Open the GitHub Foundations Certification offer\n3. Claim your free exam voucher\n4. Prepare using GitHub's resources, Microsoft Learn or DataCamp\n5. Take the certification exam\n\nBonus: GitHub Student Developer Pack also includes 𝟑 𝐦𝐨𝐧𝐭𝐡𝐬 𝐨𝐟 𝐟𝐫𝐞𝐞 𝐃𝐚𝐭𝐚𝐂𝐚𝐦𝐩 𝐚𝐜𝐜𝐞𝐬𝐬, which you can use for the GitHub Foundations prep track.\nGitHub Foundations normally costs $99, so if you're an eligible student already learning Git and GitHub, take advantage of the free voucher while it's available.\n\nFree certification voucher: https://lnkd.in/dyna_SSd\nGitHub Student Developer Pack: https://lnkd.in/dJKvh5dc\nMicrosoft Learn exam prep: https://lnkd.in/dAQWKUcQ\n\n Hope it helps someone :)\nHere’s the FREE Microsoft Resources Guide \nAccess it here \nhttps://lnkd.in/dUb8N6wY\n\nGitHub Microsoft Learn University of Engineering and Technology, Lahore\nMicrosoft Student Ambassador Tayyab Nadeem University of Education, Lahore\n\n Save this and share it with a student who could use it.\n\n#GitHub #GitHubEducation #GitHubFoundations #SoftwareEngineering #Students #Certification",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7511546095257448448.webp",
+        "alt": "A great way to gain more skills into GitHub, which will be..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7511546095257448448/"
+  },
+  {
+    "id": "li-7511463297393631233",
+    "type": "post",
+    "header": "2mo",
+    "title": "If anybody wanna collaborate on these projects I will be...",
+    "text": "If anybody wanna collaborate on these projects I will be happy to do so\n\n10 AI Projects That Get You Hired with (links)\nAll buildable. All on GitHub. All 50+ Stars.\n4 beginner. 4 intermediate. 2 advanced.\n\n-- Beginner --\n\n1 → RAG App With Real Evaluations\nRetrieval that you can actually score.\nRagas for metrics, Phoenix for traces.\nhttps://lnkd.in/grUWWNb9\nhttps://lnkd.in/gq5aYszA\n\n2 → Autonomous Research Agent\nPlans, searches, cites every source.\nWrites the full report unattended.\nhttps://lnkd.in/gQPvHiAc\n\n3 → Local Deep Research Agent\nSame idea, nothing leaves your machine.\nRuns on Ollama or LM Studio.\nhttps://lnkd.in/gqUGv4Sk\n\n4 → AI Search Engine\nSearches the web with real citations.\nSelf-hosted, no API bills.\nhttps://lnkd.in/gxfVd6uy\n\n-- Intermediate --\n\n5 → AgentOps Dashboard\nTracks cost, latency and failures.\nCatch regressions before users do.\nhttps://lnkd.in/gDcjf-Wn\n\n6 → Document Extraction Pipeline\nTurns PDFs into structured data.\nTables, formulas and scans included.\nhttps://lnkd.in/gyQZEyA5\n\n7 → Code Review Bot for GitHub\nReviews PRs line by line.\nShips as a GitHub Action.\nhttps://lnkd.in/gRtFQSy8\n\n8 → Multi-Agent Workflow Planner\nPlanner and executor, with fallbacks.\nLangGraph for state, CrewAI for roles.\nhttps://lnkd.in/g45WR-Bz\nhttps://lnkd.in/ghGbU8Z3\n\n-- Advanced --\n\n9 → Voice AI Agent\nHandles real calls end to end.\nPipecat wires STT, LLM and TTS.\nhttps://lnkd.in/guvJx-nx\n\n10 → Prompt Security Scanner\nHunts injection and data leaks.\nNVIDIA maintains the attack library.\nhttps://lnkd.in/gRp95ckk\n\nBuild one per week. Your portfolio does the talking.\n\nSave this list. Pick one. Start today.\nRepost for anyone breaking into AI.\n\nFollow Ved Prakash Meena for more AI resources.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7511463297393631233.webp",
+        "alt": "If anybody wanna collaborate on these projects I will be..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7511463297393631233/"
+  },
+  {
+    "id": "li-7511315965490540545",
+    "type": "post",
+    "header": "2mo",
+    "title": "The end of September 27th marked the end of a journey—a...",
+    "text": "Salam Alaykum!\n\nThe end of September 27th marked the end of a journey—a journey in which I made friends and brothers I thought I would never meet. STEM Alexandria was a great choice I—Alhamdulillah—made. I learned great things from it. I will be lying if I said it was a totally lovable or easy journey, but I think that without it, I wouldn't have become the person I am now.\n\nIt also marked the start of a new journey: think of the clouds as a magical gate to a whole new world, and hopefully everything Allah has given me will help tremendously in this journey ahead.\n\nI would like to—again—give a final shout-out to my parents and siblings. Inshallah, we will meet again in a much better place. And thank you. <3",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7511315965490540545.webp",
+        "alt": "The end of September 27th marked the end of a journey—a..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7511315965490540545_2.webp",
+        "alt": "The end of September 27th marked the end of a journey—a..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7511315965490540545_3.webp",
+        "alt": "The end of September 27th marked the end of a journey—a..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7511315965490540545_4.webp",
+        "alt": "The end of September 27th marked the end of a journey—a..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7511315965490540545/"
+  },
+  {
+    "id": "li-7465409211401887745",
+    "type": "post",
+    "header": "6mo",
+    "title": "محتاجين نفكر بعض انو في ناس معانا اخواتنا مش قادرين يتهنوا...",
+    "text": "السلام عليكم, كل عام و انتم بخير\nمحتاجين نفكر بعض انو في ناس معانا اخواتنا مش قادرين يتهنوا بنفس الفرحة بتاعتنا\n\nأثناء مأحنا كنا بنحتفل امبارح بليل بقدوم عيد الاضحى, حصل قصف مدفعي من الاحتلال على مدينة خان يونس و مخيمي البريج و جباليا بقطاع غزة, و سمعت انو في فوق ال20 مصاب\n\nفأحنا محتاجين بجد انو ننتبه لفكرة انو مازال العدو ينهش في اخواتنا و احنا بعدهم, كلنا محتاجين نرجع لربنا, و نفتكرهم في الدعاء, و نشير عنهم و نملا الميديا عنهم, زي ماحنا بنعمل ترند كل شوية محتاجين نخليهم الترند دايما, و لا تنسوا المقاطعة\n\nAssalam Alikum\nEid Mubarak to all of you!\n\nI think it's safe to say that we need to keep reminding eachother that not miles away, our brothers and sisters can't enjoy this Eid like how we're doing.\n\nYesterday while we were preparing for Eid, Israeli artillery shelling and drone strikes have been continuously reported across the Gaza Strip. The bombardment specifically targeted the city of Khan Younis, as well as the Bureij and Jabalia refugee camps. Local and medical sources have reported casualties and multiple injuries from these attacks, and I heard that there were about 20 injuries.\n\nSo, we really need to be alerted to the fact that the enemy is still slowly eating away our brothers and sisters. And, don't worry, we're next after them, so, what to do?\n1-we all need to repent to god, every haram visual and audible either we make or perceive need to be stopped. the prayers we keep delaying need to be done, and all god's commandments need to be fullfilled.\n2-we can't forget our brothers and sisters from our dua, as this is the only we weapon we have, yet, this is the strongest weapon ever, if we just used it.\n3-we need to fill social media with news about them, let the world not sleep off what's happening to them, a continuous trend that will continue until we take our rights back.\n4-don't forget the boycott, forget the huge economic effect it has been having on the enemy, are you really that weak to buy from the person who is brutally murdering your family by the thousands? exactly.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7465409211401887745.webp",
+        "alt": "محتاجين نفكر بعض انو في ناس معانا اخواتنا مش قادرين يتهنوا..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7465409211401887745_2.webp",
+        "alt": "محتاجين نفكر بعض انو في ناس معانا اخواتنا مش قادرين يتهنوا..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7465409211401887745/"
+  },
+  {
+    "id": "li-7429984895298428928",
+    "type": "post",
+    "header": "9mo · Video Post",
+    "title": "ربنا بلغنا رمضان، بلاش تضيعه من إيدك",
+    "text": "ربنا بلغنا رمضان، بلاش تضيعه من إيدك!",
+    "bgImage": "",
+    "embeds": [],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7429984895298428928/"
+  },
+  {
+    "id": "li-7419098096531578880",
+    "type": "post",
+    "header": "10mo",
+    "title": "أنصح كل الشباب بتحميل HaramBlur إرضاءا لله أولا وأن يدعموا...",
+    "text": "أنصح كل الشباب بتحميل HaramBlur إرضاءا لله أولا وأن يدعموا هذا العمل ولو بالكلمة فيكون في ميزان الحسنات لكل من دعا الى هذا الخير\nفالدال على الخير كفاعله\nhttps://haramblur.com/\n\nالاخوة نصحوني بان أتجنب المدح المباشر ، ولم أقصد ان امدح شخصه ولكن من باب شكر اهل الفضل ليس إلا وجزاكم الله خير الجزاء على الكلام الطيب",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7419098096531578880.webp",
+        "alt": "أنصح كل الشباب بتحميل HaramBlur إرضاءا لله أولا وأن يدعموا..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7419098096531578880/"
+  },
+  {
+    "id": "li-7347478233421877248",
+    "type": "post",
+    "header": "1yr",
+    "title": "Hello Everyone, since the end of G10 and I have been wanting...",
+    "text": "Hello Everyone, since the end of G10 and I have been wanting to spread the idea of my little character \"Dev Jr\"\n\nand i just realized I'm nearing its 5th year anniversary since making that character, so from yall's suggestions and help, I am now finally able to announce that\n\nDev Jr's Humble Market Has been Opened All Across Egypt\nI tried keeping the prices as low as i can with the producer, so if you want to support me and spread the icon, i will be very glad, it has been some long years folks!\n\nhttps://lnkd.in/dU_5MtDS",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7347478233421877248.webp",
+        "alt": "Hello Everyone, since the end of G10 and I have been wanting..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7347478233421877248/"
+  },
+  {
+    "id": "li-7326967211477102593",
+    "type": "post",
+    "header": "1yr",
+    "title": "Last year, I was not able to qualify for the finals for...",
+    "text": "Last year, I was not able to qualify for the finals for ECPC, this pushed me to create a programming team so other people get the chance to qualify, for the past 6 months, I have been working on a team called \"Code Venture\", where we explain the language basics of python and C++ and then dived into the field of Competitive Programming, 2 weeks ago was our award ceremony, and I'm very happy to share it with you all.\n\nI would like to give a special thank you to our dear instructors that helped making this dream happen!\nSama Elbanna, Ziad Amr, Ahmed Shaaban, Yassen Mohamed.",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_7326967211477102593.webp",
+        "alt": "Last year, I was not able to qualify for the finals for..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7326967211477102593_2.webp",
+        "alt": "Last year, I was not able to qualify for the finals for..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7326967211477102593_3.webp",
+        "alt": "Last year, I was not able to qualify for the finals for..."
+      },
+      {
+        "type": "image",
+        "src": "assets/posts/post_7326967211477102593_4.webp",
+        "alt": "Last year, I was not able to qualify for the finals for..."
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7326967211477102593/"
+  }
+]

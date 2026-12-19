@@ -1,0 +1,22 @@
+{
+  "name": "Omar Tariq Portfolio Database",
+  "version": "1.0.0",
+  "description": "Self-contained, pluggable content database for Omar Tariq's portfolio. Swap the base URL via window.PORTFOLIO_DB_BASE or ?db=<url>.",
+  "owner": {
+    "name": "Omar Tariq",
+    "handle": "@itsomartariq",
+    "email": "businessmandevenilla@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/itsomartariq/",
+    "github": "https://github.com/itsomartariq"
+  },
+  "collections": {
+    "posts": "posts.json",
+    "education": "education.json",
+    "projects": "projects.json",
+    "experiences": "experiences.json",
+    "awards": "awards.json",
+    "skills": "skills.json",
+    "recommendations": "recommendations.json",
+    "cv": "cv.pdf"
+  }
+}

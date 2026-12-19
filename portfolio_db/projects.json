@@ -1,0 +1,389 @@
+[
+  {
+    "id": "00-tomer-listening-test",
+    "title": "Ankara University TÖMER Listening Test Website",
+    "period": "Dec 2026 – Present",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_tomer_listening.webp",
+    "description": "Built a mock listening test website modeled after the Ankara University TÖMER A1 exam with 50 mock exams, generated Turkish audio passages fetched from GitHub, Doğru/Yanlış and ordering keyboard inputs, and click-anywhere scratchpad notes.",
+    "tags": [
+      "JavaScript",
+      "GitHub",
+      "Firebase",
+      "EdTech"
+    ],
+    "linkedinUrl": "https://tomerlistentesttmrwsendhelpplz.web.app/"
+  },
+  {
+    "id": "01-omar-tariq-interactive-portfolio",
+    "title": "Omar Tariq Interactive Portfolio",
+    "period": "Dec 2026 – Present",
+    "category": "AI & Automation",
+    "image": "assets/projects/proj_01-omar-tariq-interactive-portfolio.webp",
+    "description": "Built my interactive portfolio website featuring a retro TV pixel game, school buildings gallery, museum project wall, animated experience book, pyramid trophy conveyor, second-brain skill graph, and Egyptian passport recommendation visas powered by pluggable JSON files.",
+    "tags": [
+      "JavaScript",
+      "HTML5",
+      "+7 skills"
+    ],
+    "linkedinUrl": "https://imomartariq.web.app"
+  },
+  {
+    "id": "02-turkish-vocabulary-learning-website",
+    "title": "Turkish Vocabulary Learning Website",
+    "period": "Dec 2026 – Present",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_02-turkish-vocabulary-learning-website.webp",
+    "description": "Built a Turkish vocabulary flashcard website inspired by elon.io for my TÖMER classes, upgraded to fetch modular vocabulary packages directly from GitHub (including an Ankara University TÖMER A1 frequency-sorted package from Yeni Hitit 1) with Turkish letter buttons, offline voices, and progress sync.",
+    "tags": [
+      "Python (Programming Language)",
+      "JavaScript",
+      "+6 skills"
+    ],
+    "linkedinUrl": "https://memorizeturkvocabandbeturk.web.app"
+  },
+  {
+    "id": "03-omar-tariq-s-whatsapp-translator",
+    "title": "Omar Tariq's WhatsApp Translator",
+    "period": "Oct 2026 – Present",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_03-omar-tariq-s-whatsapp-translator.webp",
+    "description": "Chrome extension I built for WhatsApp Web because I got tired of copying Turkish and Arabic messages into a translator all day. Translates inside the chat bubbles while keeping slang and dialects, remembers language per chat, translates what you type with Ctrl+Enter, and supports Groq, OpenRouter, OpenAI, Gemini, Chrome AI, or Google Translate. https://chromewebstore.google.com/detail/omar-tariqs-whatsapp-tran/kdpaembgadebpkcchnckkolongkncnmc",
+    "tags": [
+      "OpenAI",
+      "AI",
+      "Chrome Extension"
+    ],
+    "linkedinUrl": "https://chromewebstore.google.com/detail/omar-tariqs-whatsapp-tran/kdpaembgadebpkcchnckkolongkncnmc"
+  },
+  {
+    "id": "04-toefl-accountability-evidence-site-ai-video-pipe",
+    "title": "TOEFL Accountability Evidence Site & AI Video Pipeline",
+    "period": "Dec 2026 – Dec 2026",
+    "category": "AI & Automation",
+    "image": "assets/projects/proj_04-toefl-accountability-evidence-site-ai-video-pipe.webp",
+    "description": "Built a public chronological evidence website (https://imomarandtoeflscammedme.web.app/) on Firebase Hosting documenting 19 ETS/TOEFL emails from Sep to Dec 2026. Built a Python/PyMuPDF automation pipeline to redact all sensitive info, passport scans, QR codes, and text layers across all 19 PDFs with automated zero-leak checks, plus edited the accountability video with ffmpeg-skill and HyperFrames.",
+    "tags": [
+      "Python (Programming Language)",
+      "Video Editing",
+      "+8 skills"
+    ],
+    "linkedinUrl": "https://imomarandtoeflscammedme.web.app/"
+  },
+  {
+    "id": "05-affect-linkedin-accordingly-linkedin-ai-agent-sk",
+    "title": "affect-linkedin-accordingly (LinkedIn AI Agent Skill)",
+    "period": "Dec 2026 – Dec 2026",
+    "category": "AI & Automation",
+    "image": "assets/projects/proj_05-affect-linkedin-accordingly-linkedin-ai-agent-sk.webp",
+    "description": "Reusable AI agent skill (SKILL.md) I built to keep my LinkedIn updated without manual effort. Whenever I publish or paste a post, it checks whether it is a real project, award, cert, volunteering, role, publication, or nothing important, then updates only the matching profile sections in my own plain voice with real media attached.",
+    "tags": [
+      "Prompt Engineering",
+      "Playwright",
+      "+2 skills"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "06-devenilla-sources",
+    "title": "Devenilla Sources",
+    "period": "Jan 2024 – Jul 2026",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_06-devenilla-sources.webp",
+    "description": "Simple website I built in Grade 10 to host my STEM Alexandria study notes and summaries in one place instead of sending Word files one by one. Still live after 3+ years. https://devenillasources.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://devenillasources.web.app"
+  },
+  {
+    "id": "07-english-urt-practice-website",
+    "title": "English URT Practice Website",
+    "period": "Apr 2026 – Jul 2026",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_07-english-urt-practice-website.webp",
+    "description": "G12 URT practice site with 2016-2025 exams where you can write why you picked your answer and an AI reviews your reasoning. Still a bit rough around the edges but helped a lot before exams. https://stemg12englishurt.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://stemg12englishurt.web.app/"
+  },
+  {
+    "id": "08-g12-english-novel-website",
+    "title": "G12 English Novel Website",
+    "period": "Apr 2026 – Jul 2026",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_08-g12-english-novel-website.webp",
+    "description": "Compiled the story, characters, main points, and exam questions for The Count of Monte Cristo into one clean revision website for Grade 12. https://stemg12englishnovel.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://stemg12englishnovel.web.app/"
+  },
+  {
+    "id": "09-langustem",
+    "title": "LanguSTEM",
+    "period": "Dec 2025 – Jul 2026",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_09-langustem.webp",
+    "description": "Duolingo-style practice site for STEM French and German curriculum made over a weekend with Mazen Osama. Turned the curriculum into JSON drills so studying before exams isn't just reading boring sheets. https://langustem.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://langustem.web.app/"
+  },
+  {
+    "id": "10-stem-g12-arabic-vocab",
+    "title": "STEM G12 Arabic Vocab",
+    "period": "Apr 2026 – Jul 2026",
+    "category": "Hardware & STEM R&D",
+    "image": "assets/projects/proj_10-stem-g12-arabic-vocab.webp",
+    "description": "Turned our G12 Arabic curriculum lessons and vocabulary into structured JSON so you can filter by lesson and revise quickly instead of flipping through giant PDFs. https://stemarabicvocabg12.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://stemarabicvocabg12.web.app/"
+  },
+  {
+    "id": "11-stem-g12-english-vocab",
+    "title": "STEM G12 English Vocab",
+    "period": "Mar 2026 – Jul 2026",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_11-stem-g12-english-vocab.webp",
+    "description": "One of the best websites I made in Grade 12. Gathered our English vocab into JSON and built reference tables, quizzes, and flashcards out of it — newer classes at STEM Alexandria still use it. https://stemg12englishvocab.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://stemg12englishvocab.web.app/"
+  },
+  {
+    "id": "12-stem-g12-french-vocab",
+    "title": "STEM G12 French Vocab",
+    "period": "Apr 2026 – Jul 2026",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_12-stem-g12-french-vocab.webp",
+    "description": "Two-way practice quiz site for G12 French vocab (Arabic to French and French to Arabic) built from JSON unit lists, with local saving for alternative answers. https://stemfrenchvocabg12.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://stemfrenchvocabg12.web.app/"
+  },
+  {
+    "id": "13-stem-s-26-salawat-website",
+    "title": "STEM S'26 Salawat Website",
+    "period": "Jul 2026 – Jul 2026",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_13-stem-s-26-salawat-website.webp",
+    "description": "On our last day at STEM Alexandria, my class recorded ourselves sending salawat on the Prophet and combined it into one video hosted here so it stays preserved. https://s26pbuh.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://s26pbuh.web.app/"
+  },
+  {
+    "id": "14-stem-s-26-trial-1-advice-website",
+    "title": "STEM S'26 Trial 1 Advice Website",
+    "period": "Mar 2026 – Jul 2026",
+    "category": "EdTech & Web",
+    "image": "assets/projects/proj_14-stem-s-26-trial-1-advice-website.webp",
+    "description": "Built right after Trial 1 grades came out in G12. Collected advice from the top scorers in our class across subjects, studying, and admissions, with sorting by grade/text length and custom cards. https://stems26advice.web.app/",
+    "tags": [
+      "Web Development"
+    ],
+    "linkedinUrl": "https://stems26advice.web.app/"
+  },
+  {
+    "id": "15-g12-capstone-ir-traffic-control-system",
+    "title": "G12 Capstone - IR Traffic Control System",
+    "period": "Oct 2025 – May 2026",
+    "category": "Hardware & STEM R&D",
+    "image": "assets/projects/proj_15-g12-capstone-ir-traffic-control-system.webp",
+    "description": "My 5th and final capstone at STEM Alexandria with Youssef Mohamed and Bashar Mohamed. Used infrared sensors to detect cars passing through and adapt traffic light timing based on actual road traffic.",
+    "tags": [
+      "Project"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "16-g12-french-supermarket-mini-game",
+    "title": "G12 French Supermarket Mini-Game",
+    "period": "Mar 2026 – May 2026",
+    "category": "Games & Simulation",
+    "image": "assets/projects/proj_16-g12-french-supermarket-mini-game.webp",
+    "description": "A fun Grade 12 French project mini-game about our French teacher, Monsieur Mohamed Hendy, grocery shopping at 1 AM — you walk the aisles and type the French name of each item to pick it up and check out.",
+    "tags": [
+      "Project"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "17-mineralized-air-reactor-isef-2026",
+    "title": "Mineralized Air Reactor (ISEF 2026)",
+    "period": "Sep 2025 – Mar 2026",
+    "category": "AI & Robotics / R&D",
+    "image": "assets/projects/proj_17-mineralized-air-reactor-isef-2026.webp",
+    "description": "My ISEF / BASEF 2026 project with Zyad Elnouhi. A 5-stage reactor that bubbles industrial CO and flue gas into solution and mineralizes it into useful byproducts. Reached BASEF Alexandria Finals.",
+    "tags": [
+      "Project"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "18-hr-work-stress-analysis-tool",
+    "title": "HR Work Stress Analysis Tool",
+    "period": "Jan 2026 – Jan 2026",
+    "category": "AI & Automation",
+    "image": "assets/projects/proj_18-hr-work-stress-analysis-tool.webp",
+    "description": "AI HR assessment web app built for the Alexandria Water Company. Candidates fill out their background info, answer a 15-question multiple-choice and essay test tailored to them, and the app generates a stress and evaluation report for HR staff.",
+    "tags": [
+      "AI"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "19-hamada-automated-irrigation-assistant",
+    "title": "Hamada (Automated Irrigation Assistant)",
+    "period": "May 2025 – Oct 2025",
+    "category": "AI & Robotics / R&D",
+    "image": "assets/projects/proj_19-hamada-automated-irrigation-assistant.webp",
+    "description": "Built with Zyad Mohamed for Cairo Water Week 2025 and the Alexandria University Faculty of Science conference. Solar-powered automated irrigation setup with a Unity 3D simulation and an AI scheduler using light and battery readings.",
+    "tags": [
+      "Unity",
+      "AI",
+      "3D"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "20-kevin-weather-flood-detector",
+    "title": "Kevin Weather & Flood Detector",
+    "period": "Jun 2025 – Jun 2025",
+    "category": "AI & Robotics / R&D",
+    "image": "",
+    "description": "Web tool combining an AI chat interface with the OpenWeather API to check weather and river flowrate data in real time. https://kevin4irrigation.web.app/",
+    "tags": [
+      "AI"
+    ],
+    "linkedinUrl": "https://kevin4irrigation.web.app"
+  },
+  {
+    "id": "21-ecoflow-purifier-g11-s2-capstone",
+    "title": "EcoFlow Purifier (G11 S2 Capstone)",
+    "period": "Feb 2025 – May 2025",
+    "category": "Hardware & STEM R&D",
+    "image": "assets/projects/proj_21-ecoflow-purifier-g11-s2-capstone.webp",
+    "description": "My 4th STEM capstone, a multi-stage wastewater filter prototype. Honestly not my best engineering work — we ran into plenty of build issues compared to our 3D design, which taught me a lot about grounding designs before building.",
+    "tags": [
+      "3D"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "22-sky-guardian-isef-2025",
+    "title": "Sky Guardian (ISEF 2025)",
+    "period": "Oct 2024 – Feb 2025",
+    "category": "Hardware & STEM R&D",
+    "image": "assets/projects/proj_22-sky-guardian-isef-2025.webp",
+    "description": "Pocket-sized foldable safety drone prototype for ISEF 2025 School Stage using an ESP32, APM 2.8 flight controller, GPS, GSM module, and camera inside a CNC-cut and 3D-printed frame.",
+    "tags": [
+      "3D"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "23-the-dark-filter-g11-s1-capstone",
+    "title": "The Dark Filter (G11 S1 Capstone)",
+    "period": "Oct 2024 – Jan 2025",
+    "category": "AI & Robotics / R&D",
+    "image": "assets/projects/proj_23-the-dark-filter-g11-s1-capstone.webp",
+    "description": "G11 Semester 1 capstone with Mazen Osama, Amr Walid, and MoatazBellah Ahmed. A 3-layer indoor air filter box using a wet cloth layer, biochar made from wood waste, and live plants to reduce CO.",
+    "tags": [
+      "Project"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "24-bmo",
+    "title": "BMO",
+    "period": "Jan 2024 – Dec 2024",
+    "category": "AI & Robotics / R&D",
+    "image": "assets/projects/proj_24-bmo.webp",
+    "description": "Spent about a year building BMO from Adventure Time in real life inside a wooden case with a repurposed laptop. It listens with Faster-Whisper on CUDA (357% faster than my first setup), replies with OpenAI, and talks back with ElevenLabs. Accepted for publication in Global Scientific Journal.",
+    "tags": [
+      "OpenAI"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "25-eco-shift",
+    "title": "Eco-Shift",
+    "period": "Oct 2024 – Oct 2024",
+    "category": "Games & Simulation",
+    "image": "assets/projects/proj_25-eco-shift.webp",
+    "description": "Unity climate awareness game made in 48 hours for NASA Space Apps Alexandria 2024 with Team Green Educators. Your choices shift the future into 8 different endings. Won 2nd Place Grand Award (25,000 EGP).",
+    "tags": [
+      "Unity"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "26-7amasa-robofest-ev3-robot",
+    "title": "7amasa (Robofest EV3 Robot)",
+    "period": "Mar 2024 – Jul 2024",
+    "category": "Hardware & STEM R&D",
+    "image": "assets/projects/proj_26-7amasa-robofest-ev3-robot.webp",
+    "description": "Autonomous LEGO Mindstorms EV3 robot built with Team Tech Titans 904 at Ibdaa Academy under Eng. Ahmed Abo El-Ela for the Robofest Senior Game Track (Best Programming Award).",
+    "tags": [
+      "Robotics"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "27-electrofit-g10-s2-capstone",
+    "title": "Electrofit (G10 S2 Capstone)",
+    "period": "Feb 2024 – May 2024",
+    "category": "Hardware & STEM R&D",
+    "image": "assets/projects/proj_27-electrofit-g10-s2-capstone.webp",
+    "description": "G10 Semester 2 capstone — a portable pedal electric generator built from recycled materials, wooden step-up gears, and hand-wound copper coils. Took the base concept off Amazon and learned how to actually build and test the mechanics.",
+    "tags": [
+      "Project"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "28-hmeed-first-machine-learning-game",
+    "title": "Hmeed (First Machine Learning Game)",
+    "period": "Jan 2024 – Jan 2024",
+    "category": "Games & Simulation",
+    "image": "",
+    "description": "My first real ML project back in Grade 10 — built a 2D Pygame survival game about a little bug named Hmeed catching falling glue beans while dodging flies, then trained an AI to play it comparing PyTorch RL against NEAT neuroevolution.",
+    "tags": [
+      "AI"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "29-polymertech-hydrosiphonus-g10-s1-capstone",
+    "title": "Polymertech Hydrosiphonus (G10 S1 Capstone)",
+    "period": "Oct 2023 – Jan 2024",
+    "category": "AI & Robotics / R&D",
+    "image": "assets/projects/proj_29-polymertech-hydrosiphonus-g10-s1-capstone.webp",
+    "description": "My very first scientific project at age 14 with Adam Wael, Amr Fathy, and Abdelrahman Rabie. Built a recycled HDPE/PET polymer dam with steel rods and Blender fluid simulations (after our first huge mold caught fire in the rain).",
+    "tags": [
+      "Project"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  },
+  {
+    "id": "30-bibalex-attendance-sync-system",
+    "title": "BibAlex Attendance Sync System",
+    "period": "Verified on LinkedIn",
+    "category": "Web & Interactive",
+    "image": "assets/projects/proj_30-bibalex-attendance-sync-system.webp",
+    "description": "Built this for my friend Momen for an event at Bibliotheca Alexandrina — a free live check-in tool where marking someone present or absent on one computer updates every other connected computer immediately.",
+    "tags": [
+      "Project"
+    ],
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/projects/"
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "role": "Founder",
+    "organization": "The Dev JRs",
+    "period": "Aug 2024 - Apr 2026",
+    "description": "My own small software, web, and content project where I built free study websites for STEM students, small tools, games, and YouTube videos (@devenilla and @devenilla-ar). Currently paused while I focus on settling into Ankara.",
+    "linkedinUrl": "https://www.youtube.com/channel/UCyA3QDA_yT5tr7fnDW1WoFQ"
+  },
+  {
+    "role": "Software & AI Developer",
+    "organization": "Alexandria Water Company",
+    "period": "Jan 2026",
+    "description": "Built an Arabic AI HR stress and competency assessment web tool for the General Training Administration. Candidates fill out their background info, answer a tailored 15-question mix of multiple-choice and essay questions, and the app generates an evaluation report for the training staff.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/experience/"
+  },
+  {
+    "role": "Founder & General Manager",
+    "organization": "Code Venture",
+    "period": "Feb 2025 - Sep 2025",
+    "description": "Managed the team during the second semester — worked with 4 peer instructors, handled social media and school-council paperwork, and wrapped up the season with our award ceremony.",
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7326967211477102593/"
+  },
+  {
+    "role": "Founder & Instructor",
+    "organization": "Code Venture",
+    "period": "Oct 2024 - Jan 2025",
+    "description": "Started a student programming team at STEM Alexandria after my first ECPC so other students could actually prepare. Built the curriculum and taught C++ and Python basics directly to 20+ students during the first semester.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/experience/"
+  },
+  {
+    "role": "Contracted Graphic Designer",
+    "organization": "Petronovo Petroleum Services",
+    "period": "Apr 2022 - Nov 2024",
+    "description": "Worked remotely doing graphic design for Petronovo while in school: employee ID cards, company calendars, internal icons, ads, and presentation slides.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/experience/"
+  },
+  {
+    "role": "Summer Camp Volunteer Student Mentor (2024 & 2025)",
+    "organization": "Alexandria STEM School (Volunteering)",
+    "period": "Sep 2024 - Oct 2025",
+    "description": "Mentored incoming Grade 10 and 11 STEM cohorts on academic transition, capstone methodology, hygiene, and dorm life.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/volunteering-experiences/"
+  },
+  {
+    "role": "Student Gymnasium Fundraising",
+    "organization": "Alexandria STEM School (Volunteering)",
+    "period": "Sep 2024 - Sep 2025",
+    "description": "Led an EGP 11,000 student fundraising drive equipping an empty school room into a permanent student gym.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/volunteering-experiences/"
+  },
+  {
+    "role": "International Student Onboarding Peer Mentor",
+    "organization": "Ankara University (Volunteering)",
+    "period": "Oct 2026 - Present",
+    "description": "Guided newly arrived international students in Ankara through e-İkamet residence permits, fingerprinting, notarization, and registration.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/volunteering-experiences/"
+  },
+  {
+    "role": "Founder (Organization)",
+    "organization": "The Dev JRs",
+    "period": "Aug 2024 – Apr 2026",
+    "description": "Founded and led The Dev JRs organization to ship STEM student tools, educational games, and tutorials.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/organizations/"
+  },
+  {
+    "role": "Founder (Organization)",
+    "organization": "Code Venture",
+    "period": "Oct 2024 – Sep 2025",
+    "description": "Student-led programming organization at Alexandria STEM School coaching peers in C++ and Python.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/organizations/"
+  },
+  {
+    "role": "Trainee (Organization)",
+    "organization": "Ibdaa Academy",
+    "period": "Mar 2024 – Jul 2024",
+    "description": "Autonomous robotics and LEGO Mindstorms EV3 trainee for Team Tech Titans 904 at Robofest Egypt.",
+    "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/details/organizations/"
+  }
+]

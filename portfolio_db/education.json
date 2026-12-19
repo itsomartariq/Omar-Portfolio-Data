@@ -1,0 +1,99 @@
+[
+  {
+    "id": "ankara-university-se",
+    "type": "building",
+    "shortLabel": "Ankara Univ. (SE)",
+    "institution": "Ankara University — Software Engineering",
+    "program": "Bachelor of Science - BS, Software Engineering (Yazılım Mühendisliği)",
+    "period": "Jul 2031",
+    "grade": "Türkiye Scholarships Full-Ride Awardee",
+    "buildingImage": "assets/education/ankara-university-se.webp",
+    "buildingAlt": "Ankara University Department of Software Engineering Building",
+    "story": "Admitted to Software Engineering under Türkiye Scholarships. Starting engineering classes in Fall 2027 after finishing my Turkish prep year at TÖMER.",
+    "frames": []
+  },
+  {
+    "id": "ankara-tomer",
+    "type": "building",
+    "shortLabel": "Ankara Univ. TÖMER",
+    "institution": "Ankara University — TÖMER",
+    "program": "TÖMER Turkish Language Preparatory Certificate (A1-C1 Track), Turkish Language and Literature",
+    "period": "Oct 2026 – Jul 2027",
+    "grade": "",
+    "buildingImage": "assets/education/ankara-tomer.webp",
+    "buildingAlt": "Ankara University Ord. Prof. Dr. Şevket Aziz Kansu Building (TÖMER)",
+    "story": "Studying Turkish full-time at Ankara University TÖMER before starting Software Engineering. Activities: International TÖMER Conference Attendee, International Student Onboarding Peer Mentor",
+    "frames": []
+  },
+  {
+    "id": "alexandria-university",
+    "type": "emblem",
+    "shortLabel": "Alexandria Univ.",
+    "institution": "Alexandria University",
+    "program": "Faculty of Engineering (Preparatory Year - Transferred), Engineering",
+    "period": "Sep 2026 – Sep 2026",
+    "grade": "Preparatory Year",
+    "emblemLogo": "assets/education/media/alexandria-uni-logo.webp",
+    "emblemSubtitle": "FACULTY OF ENGINEERING",
+    "story": "Enrolled briefly in Preparatory Year Engineering before moving to Türkiye for Ankara University.",
+    "frames": []
+  },
+  {
+    "id": "alexandria-stem",
+    "type": "building",
+    "shortLabel": "Alexandria STEM",
+    "institution": "Alexandria STEM School",
+    "program": "High School Diploma, Mathematics Division (STEM)",
+    "period": "Sep 2023 – Jul 2026",
+    "grade": "4.0 / 4.0 GPA (100.0%)",
+    "buildingImage": "assets/education/alexandria-stem.webp",
+    "buildingAlt": "Alexandria STEM School Building",
+    "story": "Math branch graduate (4.0/4.0, 100/100 on the final STEM high school certificate). Completed 5 semester engineering capstones, founded Code Venture, and competed in NASA Space Apps, ISEF/BASEF, ICPC Teens, and Cairo Water Week. Activities: Code Venture (Founder), BASEF / Regeneron ISEF Alexandria 2026 Finalist, NASA Space Apps Alexandria 2nd Place Winner, ICPC ECPC Teens Honorable Mention, Cairo Water Week Young Water Inventors, Summer Camp Mentor (2024 & 2025), School Gymnasium Fundraising Lead",
+    "frames": [
+      {
+        "image": "assets/education/media/stem-class-photo.jpg",
+        "caption": "STEM Alexandria S'26 Class Photo",
+        "tilt": -4.5
+      },
+      {
+        "image": "assets/education/media/stem-traffic-capstone.jpg",
+        "caption": "G12 Traffic Control Capstone",
+        "tilt": 3.5
+      },
+      {
+        "image": "assets/education/media/stem-dark-filter-bmo.jpg",
+        "caption": "The Dark Filter & BMO Showcase",
+        "tilt": 4.0
+      },
+      {
+        "image": "assets/education/media/stem-ecoflow-capstone.jpg",
+        "caption": "EcoFlow Purifier Capstone",
+        "tilt": -3.2
+      }
+    ]
+  },
+  {
+    "id": "ibdaa-academy",
+    "type": "emblem",
+    "shortLabel": "Ibdaa Academy",
+    "institution": "Ibdaa Academy for training & Consulting",
+    "program": "Robotics & Mechatronics Training Program, Autonomous Robotics & LEGO Mindstorms EV3",
+    "period": "Mar 2024 – Jul 2024",
+    "grade": "Completed",
+    "emblemLogo": "assets/education/media/ibdaa-academy-logo.jpg",
+    "emblemSubtitle": "ROBOTICS & MECHATRONICS",
+    "story": "Trained in LEGO Mindstorms EV3 robotics with Eng. Ahmed Abo El-Ela and built our autonomous robot 7amasa for Robofest with Team Tech Titans. Activities: Team Tech Titans 904 (Robofest Egypt Senior Game Track)",
+    "frames": [
+      {
+        "image": "assets/education/media/ibdaa-recommendation.jpg",
+        "caption": "Recommendation Letter — Eng. Ahmed Abo El-Ela",
+        "tilt": -3.2
+      },
+      {
+        "image": "assets/education/media/robofest-2024-cert.jpg",
+        "caption": "Robofest 2024 Certificate — Team TechTitans 904",
+        "tilt": 3.5
+      }
+    ]
+  }
+]
