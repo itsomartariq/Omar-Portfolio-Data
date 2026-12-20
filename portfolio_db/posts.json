@@ -9,6 +9,22 @@
     "linkedinUrl": "https://www.linkedin.com/in/itsomartariq/"
   },
   {
+    "id": "li-7540479691179241472",
+    "type": "post",
+    "header": "Dec 20, 2026",
+    "title": "Built forty° - a retro temperature GeoGuessr for FortyGuard",
+    "text": "So I recently passed the first stage of my Automation Internship application at FortyGuard and got into the second part, which is a product evaluation where you test their Temperature API.\n\nInstead of just sending a simple test request and calling it a day, I worked with my AI to build a whole mini game around it called forty°. Think GeoGuessr, except instead of guessing where you are on the map, you are looking around a 360 degree street view and guessing the actual temperature outside.\n\nYou get a retro tablet in your hand that shows which quarter of the Earth you are in, lets you divide it down for a smaller penalty, has a built-in field guide, and has a 3D AI vision overlay from FortyGuard. Once you lock in your guess, it calls the live Temperature API, calculates your score, jumps you through a portal to the next spot, and tracks everything on a world map scoreboard at the end.\n\nSince this is a purely static frontend, you put your own free FortyGuard API key in settings to play. You can try it out here https://temperguess.web.app\n\nThanks for reading :D",
+    "bgImage": "",
+    "embeds": [
+      {
+        "type": "image",
+        "src": "assets/posts/post_forty_temperguess.webp",
+        "alt": "forty° gameplay showing 360 street view and retro tablet"
+      }
+    ],
+    "linkedinUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7540479691179241472/"
+  },
+  {
     "id": "li-7540044224927264769",
     "type": "post",
     "header": "Dec 19, 2026",

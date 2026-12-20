@@ -1,5 +1,19 @@
 [
   {
+    "id": "00-forty-temperguess",
+    "title": "forty°",
+    "period": "Dec 2026 - Present",
+    "category": "AI & Automation",
+    "image": "assets/projects/proj_forty_temperguess.webp",
+    "description": "A retro GeoGuessr-style temperature guessing game I built with AI during the product evaluation stage of the FortyGuard Automation Internship. You look around 360 degree street views, use an in-hand tablet with an Earth quarter divider, field guide, and FortyGuard AI vision overlay, and guess the street temperature live through the FortyGuard Temperature API.",
+    "tags": [
+      "JavaScript",
+      "Firebase",
+      "AI"
+    ],
+    "linkedinUrl": "https://temperguess.web.app"
+  },
+  {
     "id": "00-tomer-listening-test",
     "title": "Ankara University TÖMER Listening Test Website",
     "period": "Dec 2026 – Present",
